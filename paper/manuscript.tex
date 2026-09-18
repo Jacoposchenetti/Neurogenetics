@@ -131,8 +131,8 @@ spatial-autocorrelation-preserving spin test. Electroencephalographic
 (EEG) oscillatory power is among the most heritable human
 neurophysiological traits, and the cortical generators of the alpha
 rhythm have been characterised independently from resting-state
-magnetoencephalography --- making this a natural test bed both for
-asking whether trait genetics is regionally organised, and for asking
+magnetoencephalography. That makes it a natural test bed for two
+questions at once: whether trait genetics is regionally organised, and
 what such a test actually establishes.
 
 \textbf{Objective.} To test whether alpha-associated genetic signal is
@@ -158,28 +158,28 @@ alpha-power genes are enriched in the cortical alpha generators
 (continuous \emph{p}\_spin = 0.022; top-100 \emph{p}\_spin = 0.030),
 with the spin result corroborated by an independent surrogate model
 (\emph{p} = 0.018) and the pipeline validated by a positive control
-(\emph{p}\_spin = 2 × 10\textsuperscript{-4}). Three further tests
-dissolve that conclusion. First, it is not band-specific: theta, beta
-and delta enrich comparably or more strongly (top-100 beta
-\emph{p}\_spin = 0.011; delta 0.042; continuous theta 0.042). Second, it
-does not replicate across alpha phenotypes (occipital alpha continuous
-\emph{p}\_spin = 0.20; alpha peak frequency non-significant,
-\emph{p}\_spin ≥ 0.066). Third, against random gene sets of matched size
-the alpha set is unremarkable (\emph{p}\_geneset = 0.33) --- the
-apparent enrichment is a generic property of arbitrary gene sets in this
-cortical territory, and is invisible to a spatial-only null. No test
-survived false-discovery-rate correction across the 24-cell phenotype ×
-score × region-set grid (minimum \emph{q} = 0.127), and nominal
-significance did not survive a change of parcellation.
+(\emph{p}\_spin = 2 × 10\textsuperscript{-4}). Three further tests undo
+that conclusion. First, it is not band-specific: theta, beta and delta
+enrich comparably or more strongly (top-100 beta \emph{p}\_spin = 0.011;
+delta 0.042; continuous theta 0.042). Second, it does not replicate
+across alpha phenotypes (occipital alpha continuous \emph{p}\_spin =
+0.20; alpha peak frequency non-significant, \emph{p}\_spin ≥ 0.066).
+Third, against random gene sets of matched size the alpha set is
+unremarkable (\emph{p}\_geneset = 0.33): the apparent enrichment is a
+generic property of arbitrary gene sets in this cortical territory, and
+a spatial-only null cannot see it. No test survived false-discovery-rate
+correction across the 24-cell phenotype × score × region-set grid
+(minimum \emph{q} = 0.127), and nominal significance did not survive a
+change of parcellation.
 
 \textbf{Conclusion.} EEG alpha-power genetics shows no regionally
 specific transcriptomic signature in the cortical generators of the
 rhythm; the weak tendency that is present is shared across frequency
 bands, consistent with their known genetic correlation.
-Methodologically, this is a worked demonstration that correcting for
-spatial autocorrelation is necessary but not sufficient: a
-spin-significant, surrogate-corroborated, mechanistically plausible
-enrichment can be fully accounted for by gene-set co-expression.
+Methodologically, it shows that correcting for spatial autocorrelation
+is necessary but not, on its own, enough: an enrichment that passes the
+spin test, is backed by a surrogate model, and reads as mechanistically
+plausible can still be explained entirely by gene-set co-expression.
 Enrichment claims in imaging transcriptomics should report a gene-set
 null alongside the spatial null.
 
@@ -208,12 +208,12 @@ magnetoencephalography (MEG) from the Cam-CAN cohort and minimum-norm
 source reconstruction in the Glasser HCP-MMP1.0 multimodal parcellation
 to identify 41 cortical alpha-rhythm sources spanning occipital,
 parietal and frontal sectors. If the genetic architecture of alpha power
-were regionally organised --- if the genes that shape how much alpha a
-person produces acted preferentially where that alpha is generated ---
-those 41 regions should carry a distinguishable molecular signature.
-This possibility has practical as well as basic interest, since
+were regionally organised, so that the genes shaping how much alpha a
+person produces acted preferentially where that alpha is generated,
+those 41 regions should carry a distinguishable molecular signature. The
+question has practical as well as basic interest, since
 brain-state-dependent EEG--TMS protocols read out and target the same
-generators (Zrenner et al., 2018), but it has never been tested.
+generators (Zrenner et al., 2018), yet it has never been tested.
 
 Imaging transcriptomics provides the natural test. By correlating
 macroscale brain maps with regional gene-expression profiles from the
@@ -255,8 +255,8 @@ between them is meaningful regardless of the absolute power of any one
 GWAS. \emph{Sensitivity} is established with a positive control the test
 must recover. \emph{Robustness} is examined across three parcellations
 of different granularity. As we report below, the spin test alone
-supports H1 --- and the remaining tests dissolve it, in a way that
-carries a general lesson for enrichment analyses beyond this trait.
+supports H1; the remaining tests then take it apart, with implications
+that reach beyond this particular trait.
 
 \begin{figure}
 \centering
@@ -284,7 +284,7 @@ scalp-derived phenotypes: alpha power at the central electrode Cz
 (\textbf{alphaCz}, the pre-declared primary phenotype), alpha power at
 an occipital site (\textbf{alphaOcc}), the occipital alpha peak
 frequency (\textbf{peakOcc}, an index of individual alpha frequency),
-and --- as specificity controls --- theta, beta and delta power at Cz
+and, as specificity controls, theta, beta and delta power at Cz
 (\textbf{thetaCz, betaCz, deltaCz}). Each file contained ≈4.96 million
 autosomal SNPs with per-SNP sample size (N ≈ 6,000--7,700). The genome
 build was verified as GRCh37/hg19 (e.g., rs3094315 at chr1:752,566),
@@ -391,11 +391,11 @@ were assessed by repeating the test for all six phenotypes and both
 scores, and correcting the resulting 24-cell grid by Benjamini--Hochberg
 FDR. Robustness was assessed by repeating the primary-phenotype test in
 the Schaefer-100 and Yan-600 parcellations. Because the analysis is
-internally power-matched --- every phenotype shares the same GWAS
-design, the same expression matrix and the same null --- the
-\emph{relative} comparison between the alpha and control bands is
-informative about specificity independent of the absolute statistical
-power of any single GWAS.
+internally power-matched (every phenotype shares the same GWAS design,
+the same expression matrix and the same null), the \emph{relative}
+comparison between the alpha and control bands is informative about
+specificity independent of the absolute statistical power of any single
+GWAS.
 
 \subsubsection{2.6 Validation and complementary
 nulls}\label{validation-and-complementary-nulls}
@@ -404,9 +404,9 @@ Three analyses established the validity of the enrichment test.
 \textbf{(i) Positive control.} To confirm that the pipeline can detect a
 genuine spatial effect, we replaced the gene statistic with the gene
 loadings of the first principal component (PC1) of the AHBA expression
-matrix --- the dominant, well-replicated cortical expression gradient
---- and set the target to the top-tertile PC1 regions; a correct
-pipeline must recover a highly significant enrichment. \textbf{(ii)
+matrix, the dominant and well-replicated cortical expression gradient,
+and set the target to the top-tertile PC1 regions; a correct pipeline
+must recover a highly significant enrichment. \textbf{(ii)
 Co-expression-aware gene-set null.} Because gene-set enrichment on AHBA
 is prone to false positives from within-set spatial co-expression
 (Fulcher et al., 2021), we complemented the spin test (which permutes
@@ -433,13 +433,13 @@ ran under Python 3.12.
 signal}\label{gene-based-analysis-recovers-credible-signal}
 
 MAGMA gene-based analysis of central alpha power tested 18,053 genes. A
-single gene survived genome-wide Bonferroni and FDR correction ---
-\emph{PRKG2} (\emph{p} = 4.0 × 10\textsuperscript{-7}, \emph{q} = 0.007)
---- consistent with the modest sample size. The leading sub-threshold
-signal included the chr3p21 pleiotropic cluster (\emph{GNL3},
-\emph{GLT8D1}, \emph{NT5DC2}, \emph{PBRM1}; \emph{p} ≈ 4--5 ×
-10\textsuperscript{-5}), one of the most robust loci in psychiatric
-genetics and consistent with the ENIGMA-EEG thesis that
+single gene survived genome-wide Bonferroni and FDR correction,
+\emph{PRKG2} (\emph{p} = 4.0 × 10\textsuperscript{-7}, \emph{q} =
+0.007), consistent with the modest sample size. The leading
+sub-threshold signal included the chr3p21 pleiotropic cluster
+(\emph{GNL3}, \emph{GLT8D1}, \emph{NT5DC2}, \emph{PBRM1}; \emph{p} ≈
+4--5 × 10\textsuperscript{-5}), one of the most robust loci in
+psychiatric genetics and consistent with the ENIGMA-EEG thesis that
 psychiatric-liability genes contribute to oscillatory brain activity
 (Smit et al., 2018). The presence of this expected locus provides a
 positive control that the gene-based pipeline behaves correctly. Because
@@ -505,9 +505,9 @@ This is the point at which a conventional analysis would stop. Two
 independent scores agree, the spatial null is the field standard, an
 independent surrogate model reproduces the \emph{p}-value, the pipeline
 has passed a positive control, and the result has a ready mechanistic
-reading --- the genes that shape alpha power are over-expressed where
-alpha is generated. H1 appears supported. The three analyses that follow
-show that it is not.
+reading: the genes that shape alpha power are over-expressed where alpha
+is generated. H1 appears supported. The three analyses that follow show
+that it is not.
 
 \begin{figure}
 \centering
@@ -526,42 +526,41 @@ replicate}\label{first-test-the-enrichment-is-not-band-specific-and-does-not-rep
 Repeating the test across all six phenotypes overturned the primary
 interpretation (Table 1). In the continuous score, the theta control
 band was also nominally enriched in the alpha-source regions
-(\emph{p}\_spin = 0.042), while the occipital alpha phenotype --- the
-natural replication of the central alpha result --- was not
-(\emph{p}\_spin = 0.20). In the top-100 score, the pattern was still
-less specific: the occipital alpha phenotype (\emph{p}\_spin = 0.008)
-and the beta control band (\emph{p}\_spin = 0.011) gave the strongest
-signals of all, both exceeding central alpha (\emph{p}\_spin = 0.030),
-with delta also nominally significant (\emph{p}\_spin = 0.042). The
-alpha peak-frequency (IAF) phenotype --- arguably the most
-closed-loop-relevant, since the controller locks to it --- was not
-significant for either score (continuous \emph{p}\_spin = 0.13; top-100
-\emph{p}\_spin = 0.066). Critically, after Benjamini--Hochberg
-correction across the 24-cell phenotype × score × region-set grid,
-\textbf{no test remained significant} (minimum \emph{q} = 0.127). The
-prefrontal-hub subset was null or negative throughout.
+(\emph{p}\_spin = 0.042), while the occipital alpha phenotype, the
+natural replication of the central alpha result, was not (\emph{p}\_spin
+= 0.20). In the top-100 score, the pattern was still less specific: the
+occipital alpha phenotype (\emph{p}\_spin = 0.008) and the beta control
+band (\emph{p}\_spin = 0.011) gave the strongest signals of all, both
+exceeding central alpha (\emph{p}\_spin = 0.030), with delta also
+nominally significant (\emph{p}\_spin = 0.042). The alpha peak-frequency
+(IAF) phenotype, arguably the most closed-loop-relevant since the
+controller locks to it, was not significant for either score (continuous
+\emph{p}\_spin = 0.13; top-100 \emph{p}\_spin = 0.066). After
+Benjamini--Hochberg correction across the 24-cell phenotype × score ×
+region-set grid, \textbf{no test remained significant} (minimum \emph{q}
+= 0.127). The prefrontal-hub subset was null or negative throughout.
 
 \subsubsection{3.5 Second test: the alpha gene set is indistinguishable
 from random gene
 sets}\label{second-test-the-alpha-gene-set-is-indistinguishable-from-random-gene-sets}
 
-The decisive test replaces the spatial null with a gene-set null. When
-the alpha top-100 enrichment was assessed not against rotated brain maps
-but against 10,000 random gene sets of the same size, the observed
-target-versus-rest difference (0.060) proved unremarkable: it fell near
-the centre of the random-gene-set distribution (mean 0.043;
-\emph{p}\_geneset = 0.33; Fig. 4B). Arbitrary gene sets are, on average,
-mildly over-expressed in this occipito-parieto-frontal territory, and
-the alpha set is not distinguishable from them.
+This test replaces the spatial null with a gene-set null. Assessed
+against 10,000 random gene sets of the same size, rather than against
+rotated brain maps, the observed target-versus-rest difference (0.060)
+proved unremarkable: it fell near the centre of the random-gene-set
+distribution (mean 0.043; \emph{p}\_geneset = 0.33; Fig. 4B). Arbitrary
+gene sets are, on average, mildly over-expressed in this
+occipito-parieto-frontal territory, and the alpha set is not
+distinguishable from them.
 
 This entirely reframes the result reported in Section 3.3. The spin test
 asks whether the \emph{brain map} could have arisen by chance given its
 spatial smoothness, and answers no. It cannot ask whether the \emph{gene
 set} is special, because it never permutes genes. The apparent
-enrichment is therefore not evidence about alpha genetics at all --- it
-is a property of how any co-expressed set of genes distributes over this
+enrichment is therefore not evidence about alpha genetics at all. It is
+a property of how any co-expressed set of genes distributes over this
 cortical territory, exactly the inflation Fulcher et al.~(2021) predict
-and that a spatial-only null is structurally blind to.
+and that a spatial-only null cannot see.
 
 \textbf{Table 1.} Spin-test enrichment of alpha transcriptomic signal in
 the 41 alpha-source regions (Glasser HCP-MMP1.0), by phenotype and
@@ -602,14 +601,14 @@ For the primary phenotype, the direction of the continuous-score
 enrichment was consistent across all three parcellations (positive;
 \emph{z} between 1.5 and 2.0), but nominal significance was reached only
 in the native Glasser space (Table 2). Coarsening the parcellation to
-Schaefer-100 --- which more closely matches the spatial resolution of
-MEG source reconstruction --- did \textbf{not} strengthen the effect
+Schaefer-100, which more closely matches the spatial resolution of MEG
+source reconstruction, did \textbf{not} strengthen the effect
 (\emph{p}\_spin = 0.071); refining it to Yan-600 gave a similar trend
 (\emph{p}\_spin = 0.058). The top-100 score was significant only in the
-Glasser parcellation. Thus the enrichment does not survive a change of
-parcellation, and the resolution-matching prediction --- that a coarser
-atlas would recover a signal blurred at fine resolution --- was not
-borne out.
+Glasser parcellation. The enrichment therefore does not survive a change
+of parcellation, and the resolution-matching prediction, that a coarser
+atlas would recover a signal blurred at fine resolution, was not borne
+out.
 
 \begin{figure}
 \centering
@@ -655,23 +654,24 @@ rhythm. Across a pre-specified primary test, a specificity panel of
 three control bands and two further alpha phenotypes, and three
 parcellations, the answer is negative. A nominally significant
 enrichment appears for one alpha phenotype in one parcellation, but it
-is not band-specific (control bands enrich comparably or more strongly),
-not replicated by the other alpha phenotypes, not distinguishable from
-random gene sets, not robust to parcellation, and does not survive
-multiple-comparison correction. H1 is not supported.
+is not specific to alpha (control bands enrich comparably or more
+strongly), it fails to replicate in the other alpha phenotypes, it is
+indistinguishable from random gene sets, it does not hold across
+parcellations, and it does not survive multiple-comparison correction.
+H1 is not supported.
 
 \subsubsection{4.1 What the null models do and do not
 establish}\label{what-the-null-models-do-and-do-not-establish}
 
 The more transferable result concerns H2. Had we followed the common
-analytic recipe --- gene-based statistics, regional expression, spin
-test --- we would have reported a positive finding, and it would have
-looked solid. Two scores agreed. An independent surrogate model
-(brainsmash) returned essentially the same \emph{p}-value, which is
-often taken as evidence of robustness. A positive control confirmed the
-pipeline was sensitive. And the effect had an obvious mechanistic story.
-None of that was wrong; it was simply answering a narrower question than
-it appeared to.
+analytic recipe (gene-based statistics, regional expression, spin test),
+we would have reported a positive finding, and it would have looked
+solid. Two scores agreed. An independent surrogate model (brainsmash)
+returned essentially the same \emph{p}-value, which is often taken as
+evidence of robustness. A positive control confirmed the pipeline was
+sensitive. And the effect had an obvious mechanistic story. None of that
+was wrong; it was simply answering a narrower question than it appeared
+to.
 
 A spin test asks: \emph{given this brain map's spatial smoothness, could
 its overlap with the target regions have arisen by chance?} It permutes
@@ -688,11 +688,11 @@ gene set is special.
 We therefore suggest a minimum standard for enrichment claims in imaging
 transcriptomics: report a gene-set null alongside the spatial null, and
 treat a result that passes only the latter as uninterpreted rather than
-positive. The argument is not new --- Fulcher et al.~(2021) set it out
---- but we are not aware of a worked case in which a spin-significant,
-surrogate-corroborated, positive-control-validated result is shown, with
-the outcome not known in advance, to be entirely accounted for by
-co-expression. The cost of the additional null is negligible: in this
+positive. The argument is not new; Fulcher et al.~(2021) set it out.
+What we have not seen is a real case in which a result that passes the
+spin test, agrees with a surrogate model, and clears a positive control
+turns out, with the outcome unknown in advance, to be explained entirely
+by co-expression. The cost of the additional null is negligible: in this
 study it was a few minutes of computation on results already in hand.
 
 \subsubsection{4.2 What bounds the substantive
@@ -708,9 +708,9 @@ effect. Three features of the design bound this concern. Our continuous
 score deliberately used the \emph{entire} genome-wide gene-level signal
 rather than a sparse significant set, which is the analysis best suited
 to a low-powered GWAS; it too was non-specific. The positive control
-shows the enrichment machinery is not insensitive --- it recovered a
+shows the enrichment machinery is not insensitive: it recovered a
 genuine expression gradient at \emph{p}\_spin = 2 ×
-10\textsuperscript{-4} --- so the alpha null is not a floor effect of an
+10\textsuperscript{-4}, so the alpha null is not a floor effect of an
 underpowered \emph{test}, even if the underlying GWAS is underpowered.
 And the co-expression-aware gene-set null indicates that even the
 nominal alpha enrichment is a generic property of arbitrary gene sets in
@@ -736,22 +736,21 @@ attached to a given fine-grained parcel is therefore spatially
 uncertain, and the true generators are smeared across neighbouring
 parcels. This produces a resolution mismatch with \emph{abagen}'s
 parcel-level expression that biases any localised contrast toward the
-null. We tested the corollary prediction directly --- that coarsening
-the parcellation toward MEG resolution should recover a blurred signal
---- and found no such recovery (Schaefer-100 was, if anything, weaker
-than Glasser-360), which argues against a large effect merely hidden by
-resolution mismatch. We note that switching the inverse operator would
-not resolve this: all M/EEG source-reconstruction methods share
-centimetre-scale point-spread because the inverse problem is ill-posed,
-and beamformers in particular suppress coherent sources --- precisely
-the phase-coupled parieto-frontal network at issue here --- making them
-a poor remedy for this specific target.
+null. We tested the corollary prediction directly: coarsening the
+parcellation toward MEG resolution should recover a blurred signal. It
+did not (Schaefer-100 was, if anything, weaker than Glasser-360), which
+argues against a large effect merely hidden by resolution mismatch.
+Switching the inverse operator would not resolve this either. All M/EEG
+source-reconstruction methods share centimetre-scale point-spread
+because the inverse problem is ill-posed, and beamformers in particular
+suppress coherent sources, precisely the phase-coupled parieto-frontal
+network at issue here, which makes them a poor remedy for this target.
 
 Fourth, \textbf{the phenotype itself conflates periodic and aperiodic
 activity}. ENIGMA-EEG's band-power phenotypes are computed as the mean
 spectral power within a fixed frequency window and do not separate the
-periodic (oscillatory) component from the aperiodic 1/f background ---
-the offset and exponent that index cortical excitation/inhibition
+periodic (oscillatory) component from the aperiodic 1/f background,
+namely the offset and exponent that index cortical excitation/inhibition
 balance (Gao et al., 2017) and that FOOOF/\emph{specparam}
 parametrisation was developed to isolate (Donoghue et al., 2020).
 Because band-limited power is a mixture of both, a fraction of the
@@ -759,12 +758,12 @@ Because band-limited power is a mixture of both, a fraction of the
 index aperiodic, not oscillatory, genetic variation. This is not merely
 a hypothetical concern: the largest prior EEG GWAS found a genome-wide
 association between \emph{GABRA2} and beta power (Hodgkinson et al.,
-2010) --- GABAergic signalling is a principal determinant of the
-aperiodic exponent --- consistent with band power phenotypes already
-carrying an aperiodic signature. If the true signal resides in the
-aperiodic component, then the band-power-based test we ran is not merely
-underpowered for alpha specifically but may be targeting a partially
-different phenotype than the one our (oscillatory) hypothesis concerns.
+2010); since GABAergic signalling is a principal determinant of the
+aperiodic exponent, this is consistent with band-power phenotypes
+already carrying an aperiodic signature. If the true signal lies in the
+aperiodic component, then the band-power test we ran may not just be
+underpowered for alpha; it may be aimed at a partially different
+phenotype from the one our oscillatory hypothesis concerns.
 
 \textbf{Strengths.} The study is, to our knowledge, the first to bring
 an EEG-trait GWAS into imaging transcriptomics, and it is deliberately
@@ -785,8 +784,8 @@ for target selection. Our result gives no support for that: at current
 GWAS power, cortical alpha-target selection is unlikely to be informed
 by the regional molecular architecture of alpha-associated genes, and
 should continue to rest on functional and connectivity criteria. We note
-this as an implication rather than a demonstration --- no stimulation
-data are analysed here.
+this as an implication rather than a demonstration; no stimulation data
+are analysed here.
 
 \subsection{5. Limitations}\label{limitations}
 
@@ -798,8 +797,8 @@ especially for the right hemisphere and for inter-individual
 variability. (ii) A \textbf{modality gap} separates the genetic
 phenotype from the region set: the GWAS phenotypes are scalp \emph{EEG}
 band power, whereas the generators were localised from resting-state
-\emph{MEG}. The two modalities have different sensitivity profiles ---
-MEG is relatively insensitive to radial sources --- so the MEG-derived
+\emph{MEG}. The two modalities have different sensitivity profiles (MEG
+is relatively insensitive to radial sources), so the MEG-derived
 generators are an imperfect proxy for the origins of the EEG signal that
 was actually genotyped (and, downstream, for the targets of EEG-based
 closed-loop stimulation). (iii) The alpha-source set is a curated
@@ -828,22 +827,22 @@ priors, a better-motivated target for imaging transcriptomics than band
 power. It has a clearer molecular interpretation (excitation/inhibition
 balance, with GABAergic and glutamatergic receptor genes as natural
 candidates); resting EEG band power itself is highly heritable (Smit et
-al., 2005), which --- given that band power partly reflects the
-aperiodic component (see above) --- is at minimum consistent with a
-heritable aperiodic contribution, though the aperiodic component's
-heritability has not, to our knowledge, been directly estimated by twin
-or family design; and, unlike band power, it follows a graded
+al., 2005), which, given that band power partly reflects the aperiodic
+component (see above), is at minimum consistent with a heritable
+aperiodic contribution, though the aperiodic component's heritability
+has not, to our knowledge, been directly estimated by twin or family
+design; and, unlike band power, it follows a graded
 sensorimotor-to-association cortical topography that plausibly aligns
-with the dominant transcriptomic gradient of the AHBA --- the same
-gradient our positive control (Sections 2.6 and 3.2) shows the pipeline
-can detect.
+with the dominant transcriptomic gradient of the AHBA, the same gradient
+our positive control (Sections 2.6 and 3.2) shows the pipeline can
+detect.
 
 This analysis is not possible with existing secondary data: to our
 knowledge no GWAS of FOOOF/\emph{specparam} aperiodic parameters with
 public summary statistics currently exists. ENIGMA-EEG is a distributed
-meta-analytic consortium --- member cohorts retain their raw EEG and
+meta-analytic consortium: member cohorts retain their raw EEG and
 genotypes locally and contribute only summary statistics from an agreed
-pipeline --- so there is no repository of raw EEG one can request;
+pipeline, so there is no repository of raw EEG one can request;
 generating this GWAS would mean either (a) proposing an
 aperiodic-parameter sub-study to the ENIGMA-EEG working group, so that
 member cohorts run a shared FOOOF pipeline locally and contribute new
@@ -860,24 +859,24 @@ consume aperiodic gene-based statistics without modification.
 Genes associated with EEG alpha power show no regionally specific
 transcriptomic concentration in the cortical generators of the alpha
 rhythm. Any tendency toward enrichment is weak, shared with the
-non-alpha bands we tested, fragile to parcellation, and --- decisively
---- indistinguishable from what arbitrary gene sets produce in the same
-territory. Establishing whether a true band-specific signal exists will
-require a substantially larger EEG GWAS, generator maps defined at a
-spatial resolution commensurate with transcriptomic parcellations, and
-separation of the periodic and aperiodic components that present
-band-power phenotypes conflate (Section 6).
+non-alpha bands we tested, fragile to parcellation, and, most
+importantly, indistinguishable from what arbitrary gene sets produce in
+the same territory. Establishing whether a true band-specific signal
+exists will require a substantially larger EEG GWAS, generator maps
+defined at a spatial resolution commensurate with transcriptomic
+parcellations, and separation of the periodic and aperiodic components
+that present band-power phenotypes conflate (Section 6).
 
-The methodological conclusion is the one that generalises. A
-spin-significant, surrogate-corroborated, positive-control-validated
-enrichment with a ready mechanistic interpretation was fully accounted
-for by gene-set co-expression. Spatial-autocorrelation correction
-remains necessary, but it is not sufficient, and no number of additional
-\emph{spatial} nulls repairs the gap. Enrichment claims in imaging
-transcriptomics should report a gene-set null alongside the spatial null
---- the cost is minutes of computation, and the alternative is a
-literature in which an unknown fraction of regional enrichment findings
-are properties of the cortex rather than of the genes.
+The methodological point outlasts this dataset. An enrichment that
+passed the spin test, agreed with a surrogate model, cleared a positive
+control, and came with a ready mechanistic interpretation was still
+explained entirely by gene-set co-expression. Correcting for spatial
+autocorrelation is a genuine requirement, but it does not settle whether
+a gene set is special, and adding further \emph{spatial} nulls does not
+change that. The gene-set null is what settles the question, at a cost
+of minutes; without it, an unknown fraction of regional enrichment
+findings in this literature may be properties of the cortex rather than
+of the genes.
 
 \begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
 
