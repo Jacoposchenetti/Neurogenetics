@@ -164,7 +164,7 @@ def fig5_enrichment():
         axA.hist(null, bins=50, color=col, alpha=0.35, density=True)
         axA.axvline(obs, color=col, lw=2, label=f"{sname}: p={p:.3f}")
     axA.set_title("A  Primary enrichment vs spin null (alphaCz, 41 ROIs)")
-    axA.set_xlabel("mean alpha score in target"); axA.set_ylabel("density"); axA.legend(fontsize=8)
+    axA.set_xlabel("mean alpha score in target"); axA.xaxis.set_major_locator(matplotlib.ticker.MaxNLocator(5)); axA.set_ylabel("density"); axA.legend(fontsize=8)
     # (B) specificity bars
     axB = fig.add_subplot(gs[0, 1])
     sub = allp[allp.roi_set == "full"].copy()
@@ -178,7 +178,7 @@ def fig5_enrichment():
     axB.axhline(-np.log10(0.05), ls="--", lw=1, color=S.INK)
     axB.set_xticks(x); axB.set_xticklabels(order, rotation=45, ha="right", fontsize=8)
     axB.set_ylabel("−log₁₀(p_spin)")
-    axB.set_title("B  Specificity: alpha (colour) vs controls (grey); nothing survives FDR")
+    axB.set_title("B  Spin p by phenotype: alpha (colour), controls (grey); none survives FDR")
     axB.legend(fontsize=8, title="score", title_fontsize=8); axB.grid(axis="x", visible=False)
     # (C) parcellation sensitivity
     axC = fig.add_subplot(gs[1, 0])
@@ -236,7 +236,7 @@ def fig6_validation():
     p = (1 + np.sum(null >= obs)) / (len(null) + 1)
     axes[0].hist(null, bins=50, color=S.CONTROL_GREY, density=True)
     axes[0].axvline(obs, color=S.OKABE["green"], lw=2, label=f"observed\np={p:.4f}")
-    axes[0].set_title("A  Positive control (PC1 gradient)"); axes[0].set_xlabel("target−rest difference")
+    axes[0].set_title("A  Implementation check (PC1 gradient)"); axes[0].set_xlabel("target−rest difference")
     axes[0].legend(fontsize=8)
     # (B) gene-set null
     top = [g for g in (DERIVED / "alphaCz_genes_top100.txt").read_text().split() if g in expr.columns]
