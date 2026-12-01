@@ -48,27 +48,27 @@ def gene_table(pheno: str = "alphaCz") -> pd.DataFrame:
 # --------------------------------- Fig 1 pipeline ---------------------------------
 def fig1_pipeline():
     S.apply_rc()
-    fig, ax = plt.subplots(figsize=(12, 3.2)); ax.axis("off"); ax.set_xlim(0, 12); ax.set_ylim(0, 3)
+    fig, ax = plt.subplots(figsize=(12, 3.3)); ax.axis("off"); ax.set_xlim(0, 12); ax.set_ylim(0, 3)
     steps = [
         ("ENIGMA-EEG\nGWAS\n(6 phenotypes)", S.OKABE["blue"]),
         ("MAGMA\ngene-based\n(gene-level Z)", S.OKABE["skyblue"]),
         ("AHBA / abagen\nregional expression\n(Glasser 360)", S.OKABE["green"]),
         ("Alpha generators\nTabarelli 2022\n(41 ROIs)", S.OKABE["orange"]),
-        ("Enrichment vs\nspatial + gene-set\n+ control nulls", S.OKABE["vermillion"]),
+        ("Enrichment vs\nspatial and\ngene-level nulls", S.OKABE["vermillion"]),
     ]
-    w, h, y = 2.0, 1.4, 1.4
-    xs = np.linspace(0.4, 9.6, len(steps))
+    w, h, y = 2.1, 1.45, 1.4
+    xs = np.linspace(0.2, 9.7, len(steps))
     for i, (txt, col) in enumerate(steps):
         x = xs[i]
         box = FancyBboxPatch((x, y - h / 2), w, h, boxstyle="round,pad=0.05,rounding_size=0.12",
                              fc=col, ec="none", alpha=0.9)
         ax.add_patch(box)
-        ax.text(x + w / 2, y, txt, ha="center", va="center", color="white", fontsize=9.5, weight="bold")
+        ax.text(x + w / 2, y, txt, ha="center", va="center", color="white", fontsize=12, weight="bold")
         if i < len(steps) - 1:
             ax.add_patch(FancyArrowPatch((x + w, y), (xs[i + 1], y), arrowstyle="-|>",
                                          mutation_scale=16, color=S.INK, lw=1.6))
     ax.text(6, 2.8, "Do EEG alpha-power genes concentrate in the cortical generators of the alpha rhythm?",
-            ha="center", va="center", fontsize=11, style="italic", color=S.INK)
+            ha="center", va="center", fontsize=12.5, style="italic", color=S.INK)
     fig.tight_layout(); out = FIGDIR / "fig1_pipeline.png"; fig.savefig(out); plt.close(fig)
     print(f"[write] {out}")
 
@@ -243,11 +243,11 @@ def fig6_validation():
     def diff_for(gl):
         z = EL.topn_score(expr, list(gl)); return z[masks["full"]].mean() - z[~masks["full"]].mean()
     obs2 = diff_for(top); genes = expr.columns.to_numpy(); k = len(top)
-    null2 = np.array([diff_for(genes[rng.choice(len(genes), k, replace=False)]) for _ in range(3000)])
+    null2 = np.array([diff_for(genes[rng.choice(len(genes), k, replace=False)]) for _ in range(10000)])
     p2 = (1 + np.sum(null2 >= obs2)) / (len(null2) + 1)
     axes[1].hist(null2, bins=50, color=S.CONTROL_GREY, density=True)
     axes[1].axvline(obs2, color=S.ALPHA_ACCENT, lw=2, label=f"alpha top-100\np={p2:.2f}")
-    axes[1].set_title("B  Co-expression gene-set null"); axes[1].set_xlabel("target−rest difference")
+    axes[1].set_title("B  Random-gene-set null"); axes[1].set_xlabel("target−rest difference")
     axes[1].legend(fontsize=8)
     # (C) spin vs brainsmash (p-values bar)
     sv = pd.read_csv(TABLES / "validation_spin_validation.csv").iloc[0]

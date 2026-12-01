@@ -1,0 +1,19 @@
+engine,measure,z,covariates,n_genes,stat_r,p
+OLS + circular shift,u (published measure),rank(z),none,13418,0.018484992388773405,0.031596840315968405
+OLS + circular shift,u (published measure),rank(z),internal,13418,0.016969694304747866,0.043695630436956304
+OLS + circular shift,u (published measure),rank(z),internal + avg_expr,13418,0.013522856798370982,0.08969103089691031
+OLS + circular shift,u (published measure),z,none,13418,0.01854615280065965,0.033596640335966405
+OLS + circular shift,u (published measure),z,internal,13418,0.016690242946959352,0.050094990500949906
+OLS + circular shift,u (published measure),z,internal + avg_expr,13418,0.012994510511948455,0.10428957104289571
+OLS + circular shift,delta_g,rank(z),none,13418,0.018098826242891313,0.0374962503749625
+OLS + circular shift,delta_g,rank(z),internal,13418,0.016461346358182603,0.053594640535946404
+OLS + circular shift,delta_g,rank(z),internal + avg_expr,13418,0.012837510725940315,0.1040895910408959
+OLS + circular shift,delta_g,z,none,13418,0.018413576339425038,0.035896410358964105
+OLS + circular shift,delta_g,z,internal,13418,0.01640349491640487,0.0537946205379462
+OLS + circular shift,delta_g,z,internal + avg_expr,13418,0.012522351908579123,0.11958804119588042
+MAGMA GLS,u (published measure),"z (probit, truncated)",none,13418,0.010156,0.093746
+MAGMA GLS,delta_g,"z (probit, truncated)",none,13418,0.011013,0.076723
+MAGMA GLS,u (published measure),"z (probit, truncated)",internal,13418,0.0092691,0.11437
+MAGMA GLS,delta_g,"z (probit, truncated)",internal,13418,0.0099244,0.099023
+MAGMA GLS,u (published measure),"z (probit, truncated)",internal + avg_expr,13418,0.005603,0.23846
+MAGMA GLS,delta_g,"z (probit, truncated)",internal + avg_expr,13418,0.0061322,0.21891

@@ -1,0 +1,276 @@
+{
+  "per_phenotype": [
+    {
+      "model": "A",
+      "phenotype": "alphaCz",
+      "n_genes": 13418,
+      "beta": 0.017929,
+      "se": 0.023108,
+      "t": 0.7758784836420287,
+      "p_param_one_sided": 0.21891,
+      "n_rotations": 1000,
+      "p_spin": 0.2137862137862138,
+      "z_vs_spin": 0.8323431446201561
+    },
+    {
+      "model": "A",
+      "phenotype": "alphaOcc",
+      "n_genes": 13418,
+      "beta": 0.0078339,
+      "se": 0.023151,
+      "t": 0.33838279124011916,
+      "p_param_one_sided": 0.36754,
+      "n_rotations": 1000,
+      "p_spin": 0.37462537462537465,
+      "z_vs_spin": 0.37518731557787893
+    },
+    {
+      "model": "A",
+      "phenotype": "peakOcc",
+      "n_genes": 13418,
+      "beta": 0.014201,
+      "se": 0.023041,
+      "t": 0.6163360965235885,
+      "p_param_one_sided": 0.26884,
+      "n_rotations": 1000,
+      "p_spin": 0.3026973026973027,
+      "z_vs_spin": 0.6556015042789956
+    },
+    {
+      "model": "A",
+      "phenotype": "thetaCz",
+      "n_genes": 13418,
+      "beta": 0.0073257,
+      "se": 0.022831,
+      "t": 0.320866365906005,
+      "p_param_one_sided": 0.37416,
+      "n_rotations": 1000,
+      "p_spin": 0.3516483516483517,
+      "z_vs_spin": 0.3562658029788005
+    },
+    {
+      "model": "A",
+      "phenotype": "betaCz",
+      "n_genes": 13418,
+      "beta": -0.0056784,
+      "se": 0.023029,
+      "t": -0.2465760562768683,
+      "p_param_one_sided": 0.59738,
+      "n_rotations": 1000,
+      "p_spin": 0.6003996003996004,
+      "z_vs_spin": -0.20638775255681785
+    },
+    {
+      "model": "A",
+      "phenotype": "deltaCz",
+      "n_genes": 13418,
+      "beta": 0.037985,
+      "se": 0.022926,
+      "t": 1.6568524818982815,
+      "p_param_one_sided": 0.048789,
+      "n_rotations": 1000,
+      "p_spin": 0.03296703296703297,
+      "z_vs_spin": 1.7784480486586405
+    },
+    {
+      "model": "B",
+      "phenotype": "alphaCz",
+      "n_genes": 13418,
+      "beta": 0.028643,
+      "se": 0.047698,
+      "t": 0.6005073587991111,
+      "p_param_one_sided": 0.27409,
+      "n_rotations": 1000,
+      "p_spin": 0.27472527472527475,
+      "z_vs_spin": 0.6125281363418047
+    },
+    {
+      "model": "B",
+      "phenotype": "alphaOcc",
+      "n_genes": 13418,
+      "beta": -0.015111,
+      "se": 0.04778,
+      "t": -0.3162620343239849,
+      "p_param_one_sided": 0.6241,
+      "n_rotations": 1000,
+      "p_spin": 0.5734265734265734,
+      "z_vs_spin": -0.27769454570439694
+    },
+    {
+      "model": "B",
+      "phenotype": "peakOcc",
+      "n_genes": 13418,
+      "beta": 0.025418,
+      "se": 0.04753,
+      "t": 0.5347780349253103,
+      "p_param_one_sided": 0.2964,
+      "n_rotations": 1000,
+      "p_spin": 0.25074925074925075,
+      "z_vs_spin": 0.7025294530296412
+    },
+    {
+      "model": "B",
+      "phenotype": "thetaCz",
+      "n_genes": 13418,
+      "beta": 0.07516,
+      "se": 0.04712,
+      "t": 1.5950764006791172,
+      "p_param_one_sided": 0.055361,
+      "n_rotations": 1000,
+      "p_spin": 0.060939060939060936,
+      "z_vs_spin": 1.6337991533410234
+    },
+    {
+      "model": "B",
+      "phenotype": "betaCz",
+      "n_genes": 13418,
+      "beta": 0.031235,
+      "se": 0.04753,
+      "t": 0.6571638964864296,
+      "p_param_one_sided": 0.25555,
+      "n_rotations": 1000,
+      "p_spin": 0.2817182817182817,
+      "z_vs_spin": 0.6317090880377206
+    },
+    {
+      "model": "B",
+      "phenotype": "deltaCz",
+      "n_genes": 13418,
+      "beta": 0.081469,
+      "se": 0.04732,
+      "t": 1.7216610312764158,
+      "p_param_one_sided": 0.042581,
+      "n_rotations": 1000,
+      "p_spin": 0.023976023976023976,
+      "z_vs_spin": 1.8195758673445837
+    }
+  ],
+  "band_contrasts": [
+    {
+      "model": "A",
+      "alpha": "alphaCz",
+      "control": "thetaCz",
+      "t_diff": 0.45501211773602374,
+      "p_paired_spin_one_sided": 0.3156843156843157
+    },
+    {
+      "model": "A",
+      "alpha": "alphaCz",
+      "control": "betaCz",
+      "t_diff": 1.022454539918897,
+      "p_paired_spin_one_sided": 0.23976023976023977
+    },
+    {
+      "model": "A",
+      "alpha": "alphaCz",
+      "control": "deltaCz",
+      "t_diff": -0.8809739982562528,
+      "p_paired_spin_one_sided": 0.7172827172827173
+    },
+    {
+      "model": "A",
+      "alpha": "alphaOcc",
+      "control": "thetaCz",
+      "t_diff": 0.017516425334114183,
+      "p_paired_spin_one_sided": 0.45454545454545453
+    },
+    {
+      "model": "A",
+      "alpha": "alphaOcc",
+      "control": "betaCz",
+      "t_diff": 0.5849588475169875,
+      "p_paired_spin_one_sided": 0.33266733266733267
+    },
+    {
+      "model": "A",
+      "alpha": "alphaOcc",
+      "control": "deltaCz",
+      "t_diff": -1.3184696906581623,
+      "p_paired_spin_one_sided": 0.8181818181818182
+    },
+    {
+      "model": "A",
+      "alpha": "peakOcc",
+      "control": "thetaCz",
+      "t_diff": 0.29546973061758347,
+      "p_paired_spin_one_sided": 0.3926073926073926
+    },
+    {
+      "model": "A",
+      "alpha": "peakOcc",
+      "control": "betaCz",
+      "t_diff": 0.8629121528004567,
+      "p_paired_spin_one_sided": 0.33166833166833165
+    },
+    {
+      "model": "A",
+      "alpha": "peakOcc",
+      "control": "deltaCz",
+      "t_diff": -1.040516385374693,
+      "p_paired_spin_one_sided": 0.7542457542457542
+    },
+    {
+      "model": "B",
+      "alpha": "alphaCz",
+      "control": "thetaCz",
+      "t_diff": -0.994569041880006,
+      "p_paired_spin_one_sided": 0.7002997002997003
+    },
+    {
+      "model": "B",
+      "alpha": "alphaCz",
+      "control": "betaCz",
+      "t_diff": -0.05665653768731849,
+      "p_paired_spin_one_sided": 0.5104895104895105
+    },
+    {
+      "model": "B",
+      "alpha": "alphaCz",
+      "control": "deltaCz",
+      "t_diff": -1.1211536724773046,
+      "p_paired_spin_one_sided": 0.7232767232767233
+    },
+    {
+      "model": "B",
+      "alpha": "alphaOcc",
+      "control": "thetaCz",
+      "t_diff": -1.9113384350031022,
+      "p_paired_spin_one_sided": 0.8691308691308691
+    },
+    {
+      "model": "B",
+      "alpha": "alphaOcc",
+      "control": "betaCz",
+      "t_diff": -0.9734259308104145,
+      "p_paired_spin_one_sided": 0.8381618381618382
+    },
+    {
+      "model": "B",
+      "alpha": "alphaOcc",
+      "control": "deltaCz",
+      "t_diff": -2.037923065600401,
+      "p_paired_spin_one_sided": 0.8641358641358642
+    },
+    {
+      "model": "B",
+      "alpha": "peakOcc",
+      "control": "thetaCz",
+      "t_diff": -1.0602983657538068,
+      "p_paired_spin_one_sided": 0.8061938061938062
+    },
+    {
+      "model": "B",
+      "alpha": "peakOcc",
+      "control": "betaCz",
+      "t_diff": -0.1223858615611193,
+      "p_paired_spin_one_sided": 0.5554445554445554
+    },
+    {
+      "model": "B",
+      "alpha": "peakOcc",
+      "control": "deltaCz",
+      "t_diff": -1.1868829963511054,
+      "p_paired_spin_one_sided": 0.8631368631368631
+    }
+  ]
+}
