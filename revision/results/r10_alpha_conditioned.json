@@ -1,0 +1,108 @@
+{
+  "n_genes_all_bands": 18052,
+  "gene_z_correlations": {
+    "alphaCz": {
+      "alphaCz": 1.0,
+      "alphaOcc": 0.5963,
+      "peakOcc": 0.0577,
+      "thetaCz": 0.2628,
+      "betaCz": 0.3721,
+      "deltaCz": 0.1098
+    },
+    "alphaOcc": {
+      "alphaCz": 0.5963,
+      "alphaOcc": 1.0,
+      "peakOcc": 0.031,
+      "thetaCz": 0.1567,
+      "betaCz": 0.2161,
+      "deltaCz": 0.0473
+    },
+    "peakOcc": {
+      "alphaCz": 0.0577,
+      "alphaOcc": 0.031,
+      "peakOcc": 1.0,
+      "thetaCz": 0.1813,
+      "betaCz": -0.0027,
+      "deltaCz": 0.0392
+    },
+    "thetaCz": {
+      "alphaCz": 0.2628,
+      "alphaOcc": 0.1567,
+      "peakOcc": 0.1813,
+      "thetaCz": 1.0,
+      "betaCz": 0.2339,
+      "deltaCz": 0.4851
+    },
+    "betaCz": {
+      "alphaCz": 0.3721,
+      "alphaOcc": 0.2161,
+      "peakOcc": -0.0027,
+      "thetaCz": 0.2339,
+      "betaCz": 1.0,
+      "deltaCz": 0.1743
+    },
+    "deltaCz": {
+      "alphaCz": 0.1098,
+      "alphaOcc": 0.0473,
+      "peakOcc": 0.0392,
+      "thetaCz": 0.4851,
+      "betaCz": 0.1743,
+      "deltaCz": 1.0
+    }
+  },
+  "magma_conditioned": [
+    {
+      "phenotype": "alphaCz",
+      "n_genes": 13418,
+      "t": 0.8998013057053647,
+      "p_param": 0.18412,
+      "p_spin": 0.19880119880119881
+    },
+    {
+      "phenotype": "alphaOcc",
+      "n_genes": 13418,
+      "t": 0.3841220423412204,
+      "p_param": 0.35045,
+      "p_spin": 0.34265734265734266
+    },
+    {
+      "phenotype": "peakOcc",
+      "n_genes": 13418,
+      "t": 0.600743461521441,
+      "p_param": 0.27402,
+      "p_spin": 0.2757242757242757
+    }
+  ],
+  "residualised": [
+    {
+      "phenotype": "alphaCz",
+      "r2_on_controls": 0.17296013214246408,
+      "overlap_with_published_top100": 51,
+      "top100_diff": 0.04255725750857335,
+      "top100_p_spin": 0.11818818118188182,
+      "top100_p_geneset": 0.513948605139486,
+      "continuous_diff": 0.004585043508023901,
+      "continuous_p_spin": 0.047795220477952205
+    },
+    {
+      "phenotype": "alphaOcc",
+      "r2_on_controls": 0.06070667244510741,
+      "overlap_with_published_top100": 57,
+      "top100_diff": 0.020364584547921987,
+      "top100_p_spin": 0.2338766123387661,
+      "top100_p_geneset": 0.7556244375562444,
+      "continuous_diff": 0.001487322922004619,
+      "continuous_p_spin": 0.22517748225177484
+    },
+    {
+      "phenotype": "peakOcc",
+      "r2_on_controls": 0.037730655206457686,
+      "overlap_with_published_top100": 70,
+      "top100_diff": 0.08210339195554724,
+      "top100_p_spin": 0.055194480551944806,
+      "top100_p_geneset": 0.12818718128187181,
+      "continuous_diff": 0.002548951259757056,
+      "continuous_p_spin": 0.1573842615738426
+    }
+  ]
+}

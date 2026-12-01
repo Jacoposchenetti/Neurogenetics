@@ -1,0 +1,170 @@
+{
+  "rows": [
+    {
+      "engine": "OLS + circular shift",
+      "measure": "u (published measure)",
+      "z": "rank(z)",
+      "covariates": "none",
+      "n_genes": 13418,
+      "stat_r": 0.018484992388773405,
+      "p": 0.031596840315968405
+    },
+    {
+      "engine": "OLS + circular shift",
+      "measure": "u (published measure)",
+      "z": "rank(z)",
+      "covariates": "internal",
+      "n_genes": 13418,
+      "stat_r": 0.016969694304747866,
+      "p": 0.043695630436956304
+    },
+    {
+      "engine": "OLS + circular shift",
+      "measure": "u (published measure)",
+      "z": "rank(z)",
+      "covariates": "internal + avg_expr",
+      "n_genes": 13418,
+      "stat_r": 0.013522856798370982,
+      "p": 0.08969103089691031
+    },
+    {
+      "engine": "OLS + circular shift",
+      "measure": "u (published measure)",
+      "z": "z",
+      "covariates": "none",
+      "n_genes": 13418,
+      "stat_r": 0.01854615280065965,
+      "p": 0.033596640335966405
+    },
+    {
+      "engine": "OLS + circular shift",
+      "measure": "u (published measure)",
+      "z": "z",
+      "covariates": "internal",
+      "n_genes": 13418,
+      "stat_r": 0.016690242946959352,
+      "p": 0.050094990500949906
+    },
+    {
+      "engine": "OLS + circular shift",
+      "measure": "u (published measure)",
+      "z": "z",
+      "covariates": "internal + avg_expr",
+      "n_genes": 13418,
+      "stat_r": 0.012994510511948455,
+      "p": 0.10428957104289571
+    },
+    {
+      "engine": "OLS + circular shift",
+      "measure": "delta_g",
+      "z": "rank(z)",
+      "covariates": "none",
+      "n_genes": 13418,
+      "stat_r": 0.018098826242891313,
+      "p": 0.0374962503749625
+    },
+    {
+      "engine": "OLS + circular shift",
+      "measure": "delta_g",
+      "z": "rank(z)",
+      "covariates": "internal",
+      "n_genes": 13418,
+      "stat_r": 0.016461346358182603,
+      "p": 0.053594640535946404
+    },
+    {
+      "engine": "OLS + circular shift",
+      "measure": "delta_g",
+      "z": "rank(z)",
+      "covariates": "internal + avg_expr",
+      "n_genes": 13418,
+      "stat_r": 0.012837510725940315,
+      "p": 0.1040895910408959
+    },
+    {
+      "engine": "OLS + circular shift",
+      "measure": "delta_g",
+      "z": "z",
+      "covariates": "none",
+      "n_genes": 13418,
+      "stat_r": 0.018413576339425038,
+      "p": 0.035896410358964105
+    },
+    {
+      "engine": "OLS + circular shift",
+      "measure": "delta_g",
+      "z": "z",
+      "covariates": "internal",
+      "n_genes": 13418,
+      "stat_r": 0.01640349491640487,
+      "p": 0.0537946205379462
+    },
+    {
+      "engine": "OLS + circular shift",
+      "measure": "delta_g",
+      "z": "z",
+      "covariates": "internal + avg_expr",
+      "n_genes": 13418,
+      "stat_r": 0.012522351908579123,
+      "p": 0.11958804119588042
+    },
+    {
+      "engine": "MAGMA GLS",
+      "measure": "u (published measure)",
+      "z": "z (probit, truncated)",
+      "covariates": "none",
+      "n_genes": 13418,
+      "stat_r": 0.010156,
+      "p": 0.093746
+    },
+    {
+      "engine": "MAGMA GLS",
+      "measure": "delta_g",
+      "z": "z (probit, truncated)",
+      "covariates": "none",
+      "n_genes": 13418,
+      "stat_r": 0.011013,
+      "p": 0.076723
+    },
+    {
+      "engine": "MAGMA GLS",
+      "measure": "u (published measure)",
+      "z": "z (probit, truncated)",
+      "covariates": "internal",
+      "n_genes": 13418,
+      "stat_r": 0.0092691,
+      "p": 0.11437
+    },
+    {
+      "engine": "MAGMA GLS",
+      "measure": "delta_g",
+      "z": "z (probit, truncated)",
+      "covariates": "internal",
+      "n_genes": 13418,
+      "stat_r": 0.0099244,
+      "p": 0.099023
+    },
+    {
+      "engine": "MAGMA GLS",
+      "measure": "u (published measure)",
+      "z": "z (probit, truncated)",
+      "covariates": "internal + avg_expr",
+      "n_genes": 13418,
+      "stat_r": 0.005603,
+      "p": 0.23846
+    },
+    {
+      "engine": "MAGMA GLS",
+      "measure": "delta_g",
+      "z": "z (probit, truncated)",
+      "covariates": "internal + avg_expr",
+      "n_genes": 13418,
+      "stat_r": 0.0061322,
+      "p": 0.21891
+    }
+  ],
+  "corr_u_dg": 0.9898584682056787,
+  "corr_u_avg_expr": 0.2067400928644771,
+  "corr_dg_avg_expr": 0.21883461936350979,
+  "corr_z_avg_expr": 0.021025383704939282
+}

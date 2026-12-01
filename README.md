@@ -5,11 +5,15 @@
 
 Code and derived results for the study:
 
-> **A significant enrichment that is not: spatial nulls, co-expression, and the
-> imaging transcriptomics of EEG alpha-power genetics**
+> **A spin-test enrichment that gene-level nulls reverse: no regional transcriptomic
+> signature for EEG alpha-power genetics**
 
 The manuscript is in [`paper/manuscript.pdf`](paper/manuscript.pdf) (source:
-`paper/manuscript.md`, `paper/manuscript.tex`).
+`paper/manuscript.md`, `paper/manuscript.tex`). This is the version revised after the
+first round of review at PCI Neuroscience (December 2026); the analyses added in
+revision are in [`revision/`](revision/README.md). The first preprint version
+(v1.0.0, July 2026) had the title *A significant enrichment that is not: spatial
+nulls, co-expression, and the imaging transcriptomics of EEG alpha-power genetics*.
 
 ## What this study does
 
@@ -19,22 +23,25 @@ It asks two questions at once.
 the 41 cortical generators of the alpha rhythm (Tabarelli et al., 2022) than in the
 rest of cortex, and is any such enrichment *specific* to the alpha band?
 
-**Methodological:** does the answer survive complementary null models — or only the
-spin test that is the field standard?
+**Methodological:** does an enrichment that passes the spin test also pass tests
+that compare the alpha genes with other genes in the same territory?
 
 Pipeline: ENIGMA-EEG GWAS summary statistics → MAGMA gene-based analysis → Allen
 Human Brain Atlas regional expression (`abagen`) → enrichment tested against a
-spatial (spin) null, a co-expression-aware gene-set null, and a positive control,
-across 6 phenotypes and 3 parcellations.
+spatial (spin) null and against gene-level tests (random, matched and
+co-expression-preserving gene-set nulls; a MAGMA gene-property regression with a
+spatial null on its coefficient), across 6 phenotypes and 3 parcellations.
 
-**Result.** Judged by the spin test alone the hypothesis appears supported
-(*p*_spin = 0.022), and the result is corroborated by an independent surrogate model
-while the pipeline passes a positive control. It then dissolves: the enrichment is
-not band-specific, does not replicate across alpha phenotypes, does not survive a
-change of parcellation or FDR correction, and — decisively — is indistinguishable
-from random gene sets of matched size (*p*_geneset = 0.33). Correcting for spatial
-autocorrelation is necessary but not sufficient; enrichment claims should report a
-gene-set null alongside the spatial null.
+**Result.** By the spin test alone the hypothesis appears supported
+(*p*_spin = 0.022), and an independent surrogate model agrees. No gene-level test
+supports it: the alpha genes do not differ from random gene sets (*p* = 0.33), from
+sets matched for gene length, SNP density and mean expression (*p* = 0.61), or from
+co-expression-matched sets (*p* = 0.58), and the gene-property regression is null
+(*p*_spin = 0.21). The spin result comes from a small elevation of expression in the
+target territory that most genes share, tied to the cortical expression gradients and
+to one AHBA donor; in this territory the spin test rejects for 30% of random gene sets.
+Enrichment claims should report a competitive gene-level test alongside the spatial
+null.
 
 ---
 
@@ -52,6 +59,8 @@ results/figures/         intermediate figures produced by the analysis scripts
 results/logs/            per-run JSON logs (parameters, seeds, package versions)
 paper/                   manuscript + publication figures
 paper/figures/           final figures and shared plotting style
+revision/                analyses added in peer review (PCI Neuro, round 1): scripts,
+                         results, figures, supplementary tables
 docs/methods_notes.md    methodological decisions and rationale
 ```
 
@@ -193,15 +202,17 @@ inside that directory.
   cortical vertices).
 - **Two enrichment scores.** A threshold-free *continuous* score (rank correlation
   between a region's expression profile and the genome-wide gene-level statistics)
-  is the primary readout, since only one gene survives genome-wide correction; a
-  *top-100* gene-set composite is the sensitivity analysis.
+  and a *top-100* gene-set composite. Only one gene survives genome-wide correction,
+  so about half of the top-100 genes are expected to be noise.
 - **Spatial null.** Enrichment is tested against sphere-rotation (spin) permutations
   of parcel centroids on fsaverage5, implemented in `enrichment_lib.gen_spins` because
   the spin generator was removed from the installed `netneurotools` version. It is
   cross-checked against `brainsmash` surrogate maps.
-- **Co-expression null.** Because transcriptomic enrichment is prone to false
-  positives from within-set co-expression, the top-100 result is additionally tested
-  against 10,000 random gene sets of matched size.
+- **Gene-level nulls.** The spin test permutes space, never genes, so it cannot tell
+  whether a gene set differs from other genes. The top-100 result is tested against
+  10,000 random gene sets of the same size (the *random-gene-set null*), and in
+  revision against matched and co-expression-preserving sets and a MAGMA
+  gene-property regression with a spatial null (see `revision/`).
 - **AHBA donors.** Five of six donors are used; donor 15496 was unavailable at source
   (the Allen file returns HTTP 404). Set `config.yaml: abagen.donors` back to all six
   if it is restored.
@@ -213,7 +224,7 @@ Further rationale is in [`docs/methods_notes.md`](docs/methods_notes.md).
 If you use this code, please cite the archived release:
 
 > Schenetti, J. (2026). *Neurogenetics: analysis code and derived results for an
-> imaging-transcriptomics test of EEG alpha-power genetics* (v1.0.0) [Software].
+> imaging-transcriptomics test of EEG alpha-power genetics* (v1.1.0) [Software].
 > Zenodo. https://doi.org/10.5281/zenodo.21514560
 
 together with the manuscript and the underlying resources:

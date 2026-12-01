@@ -1,0 +1,6 @@
+# MEAN_SAMPLE_SIZE = 7645
+# TOTAL_GENES = 13418
+# TEST_DIRECTION = one-sided, positive (set), one-sided, positive (covar)
+VARIABLE      TYPE  NGENES         BETA     BETA_STD           SE            P
+u            COVAR   13418       3.6771     0.010156       2.7896     0.093746
+dg           COVAR   13418     0.032199     0.011013     0.022555     0.076723

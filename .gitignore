@@ -46,3 +46,8 @@ Thumbs.db
 
 # tooling config
 .claude/
+
+# Revision analyses: large regenerable MAGMA covariate files (1,000 rotated columns each)
+revision/magma/covar_spin.txt
+revision/magma/covar_strat.txt
+revision/magma/covar_cond.txt

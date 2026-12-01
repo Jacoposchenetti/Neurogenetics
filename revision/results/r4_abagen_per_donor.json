@@ -1,0 +1,30 @@
+{
+  "donors": [
+    "9861",
+    "10021",
+    "12876",
+    "14380",
+    "15697"
+  ],
+  "shape_per_donor": [
+    360,
+    15563
+  ],
+  "n_genes_common_with_published": 15563,
+  "nan_cells_in_aggregate": 0,
+  "max_abs_diff_vs_published": 1.2690409489923837e-07,
+  "regions_all_nan_per_donor": {
+    "9861": 0,
+    "10021": 0,
+    "12876": 180,
+    "14380": 180,
+    "15697": 180
+  },
+  "counts_columns": [
+    "9861",
+    "10021",
+    "12876",
+    "14380",
+    "15697"
+  ]
+}
