@@ -1,0 +1,233 @@
+family,test,p,source,kind,q_bh_all,q_by_all,q_bh_family
+lobe-stratified,deltaCz gene-property spin,0.002997002997002997,S7,gene-level (competitive),0.262117387755102,1.0,0.09290709290709291
+"hemisphere, sampling, donors",donor 10021 alone continuous spin,0.0044995500449955,S8,spatial null on a score map,0.262117387755102,1.0,0.12223777622237775
+"spin test, Glasser (published grid)",alphaOcc top100 full,0.007999200079992,"Table 1, S1",spatial null on a score map,0.262117387755102,1.0,0.12718728127187282
+"hemisphere, sampling, donors",lodo_14380 continuous spin,0.0090990900909909,S8,spatial null on a score map,0.262117387755102,1.0,0.12223777622237775
+lobe-stratified,deltaCz gene-property parametric,0.0095958,S7,gene-level (competitive),0.262117387755102,1.0,0.1487349
+"spin test, Glasser (published grid)",betaCz top100 full,0.0105989401059894,"Table 1, S1",spatial null on a score map,0.262117387755102,1.0,0.12718728127187282
+"hemisphere, sampling, donors",lodo_9861 baseline spin,0.0106989301069893,S8,location baseline (all genes),0.262117387755102,1.0,0.12223777622237775
+"hemisphere, sampling, donors",lodo_9861 continuous spin,0.0111988801119888,S8,spatial null on a score map,0.262117387755102,1.0,0.12223777622237775
+"gene-level null, continuous score",alphaCz label permutation,0.0170982901709829,S6,gene-level (competitive),0.262117387755102,1.0,0.20277972202779723
+"spin test, other parcellations",alphaCz continuous brainsmash surrogates,0.0179820179820179,Fig. 4C,spatial null on a score map,0.262117387755102,1.0,0.0899100899100895
+"hemisphere, sampling, donors",lodo_15697 continuous spin,0.0186981301869813,S8,spatial null on a score map,0.262117387755102,1.0,0.12223777622237775
+"hemisphere, sampling, donors",lodo_14380 top-100 spin,0.0187981201879812,S8,spatial null on a score map,0.262117387755102,1.0,0.12223777622237775
+"spin test, Glasser (published grid)",alphaCz continuous full,0.0218978102189781,"Table 1, S1",spatial null on a score map,0.262117387755102,1.0,0.1687831216878312
+lobe-stratified,alphaOcc top-100 spin,0.0231976802319768,S7,spatial null on a score map,0.262117387755102,1.0,0.19063093690630936
+gene-property regression,deltaCz model B spin,0.0239760239760239,S2,gene-level (competitive),0.262117387755102,1.0,0.2437562437562436
+lobe-stratified,deltaCz continuous spin,0.0245975402459754,S7,spatial null on a score map,0.262117387755102,1.0,0.19063093690630936
+"hemisphere, sampling, donors",lodo_12876 top-100 spin,0.0253974602539746,S8,spatial null on a score map,0.262117387755102,1.0,0.12223777622237775
+"hemisphere, sampling, donors",directly_sampled top-100 spin,0.0258974102589741,S8,spatial null on a score map,0.262117387755102,1.0,0.12223777622237775
+"hemisphere, sampling, donors",lodo_9861 top-100 spin,0.0287971202879712,S8,spatial null on a score map,0.262117387755102,1.0,0.12223777622237775
+"spin test, Glasser (published grid)",alphaCz top100 full,0.0300969903009699,"Table 1, S1",spatial null on a score map,0.262117387755102,1.0,0.1687831216878312
+"hemisphere, sampling, donors",donor 15697 left hemisphere baseline spin,0.030996900309969,S12,location baseline (all genes),0.262117387755102,1.0,0.12223777622237775
+"hemisphere, sampling, donors",donor 15697 alone baseline spin,0.0310968903109689,S8,location baseline (all genes),0.262117387755102,1.0,0.12223777622237775
+decomposition (alphaCz continuous),OLS + circular shift; u (published measure); rank(z); none,0.0315968403159684,S6,decomposition of one test,0.262117387755102,1.0,0.12103789621037896
+"hemisphere, sampling, donors",lodo_12876 continuous spin,0.0325967403259674,S8,spatial null on a score map,0.262117387755102,1.0,0.12223777622237775
+gene-property regression,deltaCz model A spin,0.0329670329670329,S2,gene-level (competitive),0.262117387755102,1.0,0.2437562437562436
+decomposition (alphaCz continuous),OLS + circular shift; u (published measure); z; none,0.0335966403359664,S6,decomposition of one test,0.262117387755102,1.0,0.12103789621037896
+"gene-level null, continuous score",alphaCz circular shift,0.0337966203379662,S6,gene-level (competitive),0.262117387755102,1.0,0.20277972202779723
+lobe-stratified,thetaCz continuous spin,0.03519648035196481,S7,spatial null on a score map,0.262117387755102,1.0,0.2182181781821818
+decomposition (alphaCz continuous),OLS + circular shift; delta_g; z; none,0.0358964103589641,S6,decomposition of one test,0.262117387755102,1.0,0.12103789621037896
+decomposition (alphaCz continuous),OLS + circular shift; delta_g; rank(z); none,0.0374962503749625,S6,decomposition of one test,0.262117387755102,1.0,0.12103789621037896
+"hemisphere, sampling, donors",directly_sampled continuous spin,0.0380961903809619,S8,spatial null on a score map,0.262117387755102,1.0,0.12261273872612738
+"hemisphere, sampling, donors",lodo_14380 baseline spin,0.0406959304069593,S8,location baseline (all genes),0.262117387755102,1.0,0.12261273872612738
+"hemisphere, sampling, donors",directly_sampled baseline spin,0.0411958804119588,S8,location baseline (all genes),0.262117387755102,1.0,0.12261273872612738
+"spin test, Glasser (published grid)",thetaCz continuous full,0.0416958304169583,"Table 1, S1",spatial null on a score map,0.262117387755102,1.0,0.1687831216878312
+"spin test, Glasser (published grid)",deltaCz top100 full,0.0421957804219578,"Table 1, S1",spatial null on a score map,0.262117387755102,1.0,0.1687831216878312
+gene-property regression,deltaCz model B parametric,0.042581,S2,gene-level (competitive),0.262117387755102,1.0,0.2437562437562436
+"hemisphere, sampling, donors",donor 10021 alone baseline spin,0.0435956404359564,S8,location baseline (all genes),0.262117387755102,1.0,0.12261273872612738
+decomposition (alphaCz continuous),OLS + circular shift; u (published measure); rank(z); internal,0.0436956304369563,S6,decomposition of one test,0.262117387755102,1.0,0.12103789621037896
+conditioning on other bands,alphaCz residualised continuous spin,0.0477952204779522,S4,spatial null on a score map,0.262117387755102,1.0,0.37598764871492146
+lobe-stratified,alphaCz continuous spin,0.047995200479952004,S7,spatial null on a score map,0.262117387755102,1.0,0.24797520247975202
+gene-property regression,deltaCz model A parametric,0.048789,S2,gene-level (competitive),0.262117387755102,1.0,0.2437562437562436
+decomposition (alphaCz continuous),OLS + circular shift; u (published measure); z; internal,0.0500949905009499,S6,decomposition of one test,0.262117387755102,1.0,0.12103789621037896
+"hemisphere, sampling, donors",left hemisphere continuous spin,0.051094890510948905,S8,spatial null on a score map,0.262117387755102,1.0,0.12338239860224502
+"hemisphere, sampling, donors",lodo_12876 baseline spin,0.0520947905209479,S8,location baseline (all genes),0.262117387755102,1.0,0.12338239860224502
+"hemisphere, sampling, donors",donor 15697 alone top-100 spin,0.0520947905209479,S8,spatial null on a score map,0.262117387755102,1.0,0.12338239860224502
+decomposition (alphaCz continuous),OLS + circular shift; delta_g; rank(z); internal,0.0535946405359464,S6,decomposition of one test,0.262117387755102,1.0,0.12103789621037896
+decomposition (alphaCz continuous),OLS + circular shift; delta_g; z; internal,0.0537946205379462,S6,decomposition of one test,0.262117387755102,1.0,0.12103789621037896
+conditioning on other bands,peakOcc residualised top-100 spin,0.0551944805519448,S4,spatial null on a score map,0.262117387755102,1.0,0.37598764871492146
+gene-property regression,thetaCz model B parametric,0.055361,S2,gene-level (competitive),0.262117387755102,1.0,0.2437562437562436
+"spin test, other parcellations",alphaCz continuous yan600,0.0582941705829417,Table 2,spatial null on a score map,0.2659141493258082,1.0,0.1188214511882145
+lobe-stratified,betaCz continuous spin,0.06059394060593941,S7,spatial null on a score map,0.2659141493258082,1.0,0.25533696630336966
+gene-property regression,thetaCz model B spin,0.0609390609390609,S2,gene-level (competitive),0.2659141493258082,1.0,0.2437562437562436
+"hemisphere, sampling, donors",left hemisphere baseline spin,0.06109389061093891,S8,location baseline (all genes),0.2659141493258082,1.0,0.13746125387461255
+location baseline,"baseline map spin, bilateral",0.06189381061893811,S9,location baseline (all genes),0.2659141493258082,1.0,0.130653601306536
+lobe-stratified,peakOcc top-100 spin,0.0658934106589341,S7,spatial null on a score map,0.269825649014046,1.0,0.25533696630336966
+"spin test, Glasser (published grid)",peakOcc top100 full,0.0660933906609339,"Table 1, S1",spatial null on a score map,0.269825649014046,1.0,0.22660591083748766
+location baseline,targets vs rest on PC2 (two-sided),0.06629337066293371,S9,location baseline (all genes),0.269825649014046,1.0,0.130653601306536
+"spin test, other parcellations",alphaCz continuous schaefer100,0.0712928707129287,Table 2,spatial null on a score map,0.2851714828517148,1.0,0.1188214511882145
+decomposition (alphaCz continuous),"MAGMA GLS; delta_g; z (probit, truncated); none",0.076723,S6,decomposition of one test,0.30169044067796613,1.0,0.1340865913408659
+"spin test, Glasser (published grid)",thetaCz top100 full,0.078992100789921,"Table 1, S1",spatial null on a score map,0.3054361230543612,1.0,0.236976302369763
+"hemisphere, sampling, donors",donor 10021 alone top-100 spin,0.0837916208379162,S8,spatial null on a score map,0.31868288580977966,1.0,0.17955347322410614
+gene-set nulls,alphaOcc random spin-standardised,0.0855914408559144,S5,gene-level (competitive),0.3202776496543894,1.0,0.6763723627637235
+lobe-stratified,alphaOcc top-100 gene-set,0.0892910708929107,S7,gene-level (competitive),0.32512998700129986,1.0,0.2584664610462031
+decomposition (alphaCz continuous),OLS + circular shift; u (published measure); rank(z); internal + avg_expr,0.0896910308969103,S6,decomposition of one test,0.32512998700129986,1.0,0.1340865913408659
+decomposition (alphaCz continuous),"MAGMA GLS; u (published measure); z (probit, truncated); none",0.093746,S6,decomposition of one test,0.33291805954539677,1.0,0.1340865913408659
+lobe-stratified,betaCz top-100 spin,0.09479052094790522,S7,spatial null on a score map,0.33291805954539677,1.0,0.2584664610462031
+location baseline,targets vs rest on PC1 (two-sided),0.097990200979902,S9,location baseline (all genes),0.33291805954539677,1.0,0.130653601306536
+decomposition (alphaCz continuous),"MAGMA GLS; delta_g; z (probit, truncated); internal",0.099023,S6,decomposition of one test,0.33291805954539677,1.0,0.1340865913408659
+gene-set nulls,alphaOcc matched spin-standardised,0.0995900409959004,S5,gene-level (competitive),0.33291805954539677,1.0,0.6763723627637235
+lobe-stratified,alphaCz top-100 spin,0.10128987101289871,S7,spatial null on a score map,0.33291805954539677,1.0,0.2584664610462031
+decomposition (alphaCz continuous),OLS + circular shift; delta_g; rank(z); internal + avg_expr,0.1040895910408959,S6,decomposition of one test,0.33291805954539677,1.0,0.1340865913408659
+decomposition (alphaCz continuous),OLS + circular shift; u (published measure); z; internal + avg_expr,0.1042895710428957,S6,decomposition of one test,0.33291805954539677,1.0,0.1340865913408659
+"hemisphere, sampling, donors",lodo_15697 top-100 spin,0.1052894710528947,S8,spatial null on a score map,0.33291805954539677,1.0,0.21536482715364824
+lobe-stratified,baseline map spin,0.10618938106189381,S7,location baseline (all genes),0.33291805954539677,1.0,0.2584664610462031
+lobe-stratified,peakOcc top-100 gene-set,0.10838916108389161,S7,gene-level (competitive),0.3334347883892929,1.0,0.2584664610462031
+"spin test, Glasser (published grid)",alphaCz continuous hub,0.1106889311068893,"Table 1, S1",spatial null on a score map,0.3334347883892929,1.0,0.2827353628273536
+gene-set nulls,alphaOcc matched_coexpr spin-standardised,0.1113888611138886,S5,gene-level (competitive),0.3334347883892929,1.0,0.6763723627637235
+"gene-level null, continuous score",deltaCz label permutation,0.11308869113088692,S6,gene-level (competitive),0.3334347883892929,1.0,0.25407459254074594
+decomposition (alphaCz continuous),"MAGMA GLS; u (published measure); z (probit, truncated); internal",0.11437,S6,decomposition of one test,0.3334347883892929,1.0,0.13453654634536547
+"spin test, other parcellations",alphaCz top100 schaefer100,0.1152884711528847,Table 2,spatial null on a score map,0.3334347883892929,1.0,0.14411058894110587
+conditioning on other bands,alphaCz residualised top-100 spin,0.1181881811818818,S4,spatial null on a score map,0.3334347883892929,1.0,0.37598764871492146
+gene-set nulls,alphaOcc random raw,0.1183881611838816,S5,gene-level (competitive),0.3334347883892929,1.0,0.6763723627637235
+decomposition (alphaCz continuous),OLS + circular shift; delta_g; z; internal + avg_expr,0.1195880411958804,S6,decomposition of one test,0.3334347883892929,1.0,0.13453654634536547
+"spin test, Glasser (published grid)",betaCz continuous full,0.1232876712328767,"Table 1, S1",spatial null on a score map,0.3334347883892929,1.0,0.2827353628273536
+"gene-level null, continuous score",deltaCz circular shift,0.12418758124187582,S6,gene-level (competitive),0.3334347883892929,1.0,0.25407459254074594
+"gene-level null, continuous score",betaCz label permutation,0.12468753124687532,S6,gene-level (competitive),0.3334347883892929,1.0,0.25407459254074594
+lobe-stratified,deltaCz top-100 spin,0.1257874212578742,S7,spatial null on a score map,0.3334347883892929,1.0,0.27852928992815
+"hemisphere, sampling, donors",donor 15697 alone continuous spin,0.1268873112688731,S8,spatial null on a score map,0.3334347883892929,1.0,0.24825778291736042
+conditioning on other bands,peakOcc residualised top-100 gene-set,0.1281871812818718,S4,gene-level (competitive),0.3334347883892929,1.0,0.37598764871492146
+"spin test, Glasser (published grid)",peakOcc continuous full,0.1295870412958704,"Table 1, S1",spatial null on a score map,0.3334347883892929,1.0,0.2827353628273536
+location baseline,targets vs rest on PC3 (two-sided),0.1307869213078692,S9,location baseline (all genes),0.3334347883892929,1.0,0.1307869213078692
+"gene-level null, continuous score",thetaCz label permutation,0.146985301469853,S6,gene-level (competitive),0.3706585863152815,1.0,0.25407459254074594
+gene-set nulls,peakOcc matched raw,0.1485851414858514,S5,gene-level (competitive),0.37066400886793033,1.0,0.6763723627637235
+gene-set nulls,peakOcc random raw,0.1550844915508449,S5,gene-level (competitive),0.3827617238276172,1.0,0.6763723627637235
+conditioning on other bands,peakOcc residualised continuous spin,0.1573842615738426,S4,spatial null on a score map,0.3834866513348665,1.0,0.37598764871492146
+gene-set nulls,betaCz random spin-standardised,0.1586841315868413,S5,gene-level (competitive),0.3834866513348665,1.0,0.6763723627637235
+"gene-level null, continuous score",betaCz circular shift,0.16448355164483552,S6,gene-level (competitive),0.392968703129687,1.0,0.25407459254074594
+"spin test, Glasser (published grid)",deltaCz continuous full,0.1678832116788321,"Table 1, S1",spatial null on a score map,0.392968703129687,1.0,0.31030743079538203
+"spin test, Glasser (published grid)",peakOcc continuous hub,0.1680831916808319,"Table 1, S1",spatial null on a score map,0.392968703129687,1.0,0.31030743079538203
+"gene-level null, continuous score",peakOcc label permutation,0.1693830616938306,S6,gene-level (competitive),0.392968703129687,1.0,0.25407459254074594
+gene-set nulls,alphaOcc matched raw,0.1776822317768223,S5,gene-level (competitive),0.4069728949435153,1.0,0.6763723627637235
+lobe-stratified,peakOcc gene-property parametric,0.17994,S7,gene-level (competitive),0.4069728949435153,1.0,0.34717913665282085
+gene-set nulls,peakOcc matched_coexpr raw,0.1806819318068193,S5,gene-level (competitive),0.4069728949435153,1.0,0.6763723627637235
+conditioning on other bands,alphaCz gene-property parametric,0.18412,S4,gene-level (competitive),0.4107292307692308,1.0,0.37598764871492146
+lobe-stratified,thetaCz top-100 spin,0.19288071192880712,S7,spatial null on a score map,0.42322599999999994,1.0,0.34717913665282085
+"spin test, Glasser (published grid)",alphaOcc continuous hub,0.1976802319768023,"Table 1, S1",spatial null on a score map,0.42322599999999994,1.0,0.32492750724927505
+conditioning on other bands,alphaCz gene-property spin,0.1988011988011988,S4,gene-level (competitive),0.42322599999999994,1.0,0.37598764871492146
+"gene-level null, continuous score",thetaCz circular shift,0.19978002199780023,S6,gene-level (competitive),0.42322599999999994,1.0,0.2583341665833417
+"spin test, other parcellations",alphaCz top100 yan600,0.2002799720027997,Table 2,spatial null on a score map,0.42322599999999994,1.0,0.2002799720027997
+lobe-stratified,peakOcc gene-property spin,0.2017982017982018,S7,gene-level (competitive),0.42322599999999994,1.0,0.34717913665282085
+"spin test, Glasser (published grid)",alphaOcc continuous full,0.2030796920307969,"Table 1, S1",spatial null on a score map,0.42322599999999994,1.0,0.32492750724927505
+lobe-stratified,alphaCz gene-property parametric,0.21214,S7,gene-level (competitive),0.42322599999999994,1.0,0.34717913665282085
+"hemisphere, sampling, donors",left hemisphere top-100 spin,0.21277872212778723,S8,spatial null on a score map,0.42322599999999994,1.0,0.368296503682965
+lobe-stratified,alphaCz gene-property spin,0.2127872127872128,S7,gene-level (competitive),0.42322599999999994,1.0,0.34717913665282085
+gene-property regression,alphaCz model A spin,0.2137862137862138,S2,gene-level (competitive),0.42322599999999994,1.0,0.4495504495504495
+"hemisphere, sampling, donors",lodo_15697 baseline spin,0.2141785821417858,S8,location baseline (all genes),0.42322599999999994,1.0,0.368296503682965
+"gene-level null, continuous score",peakOcc circular shift,0.21527847215278473,S6,gene-level (competitive),0.42322599999999994,1.0,0.2583341665833417
+"hemisphere, sampling, donors",donor 9861 alone top-100 gene-set,0.2158784121587841,S8,gene-level (competitive),0.42322599999999994,1.0,0.368296503682965
+decomposition (alphaCz continuous),"MAGMA GLS; delta_g; z (probit, truncated); internal + avg_expr",0.21891,S6,decomposition of one test,0.42322599999999994,1.0,0.2317870588235294
+gene-property regression,alphaCz model A parametric,0.21891,S2,gene-level (competitive),0.42322599999999994,1.0,0.4495504495504495
+"hemisphere, sampling, donors",lodo_10021 continuous spin,0.220977902209779,S8,spatial null on a score map,0.42369316787329525,1.0,0.368296503682965
+conditioning on other bands,alphaOcc residualised continuous spin,0.2251774822517748,S4,spatial null on a score map,0.42820635969189963,1.0,0.37598764871492146
+"hemisphere, sampling, donors",donor 10021 left hemisphere baseline spin,0.2311768823117688,S12,location baseline (all genes),0.43604094875065336,1.0,0.37153427514391413
+conditioning on other bands,alphaOcc residualised top-100 spin,0.2338766123387661,S4,spatial null on a score map,0.43757559727898176,1.0,0.37598764871492146
+"spin test, Glasser (published grid)",betaCz continuous hub,0.2367763223677632,"Table 1, S1",spatial null on a score map,0.43798720964075283,1.0,0.3551644835516448
+decomposition (alphaCz continuous),"MAGMA GLS; u (published measure); z (probit, truncated); internal + avg_expr",0.23846,S6,decomposition of one test,0.43798720964075283,1.0,0.23846
+alpha-control contrasts,alphaCz - betaCz model A,0.2397602397602397,S3,gene-level (competitive),0.43798720964075283,1.0,0.8691308691308691
+gene-set nulls,alphaOcc matched_coexpr raw,0.2477752224777522,S5,gene-level (competitive),0.4486495794864957,1.0,0.6763723627637235
+gene-property regression,peakOcc model B spin,0.2507492507492507,S2,gene-level (competitive),0.4486495794864957,1.0,0.4495504495504495
+gene-property regression,betaCz model B parametric,0.25555,S2,gene-level (competitive),0.4486495794864957,1.0,0.4495504495504495
+gene-set nulls,betaCz matched_coexpr spin-standardised,0.2628737126287371,S5,gene-level (competitive),0.4486495794864957,1.0,0.6763723627637235
+lobe-stratified,peakOcc continuous spin,0.26317368263173685,S7,spatial null on a score map,0.4486495794864957,1.0,0.40416250000000004
+"gene-level null, continuous score",alphaOcc label permutation,0.2633736626337366,S6,gene-level (competitive),0.4486495794864957,1.0,0.27677232276772323
+"hemisphere, sampling, donors",directly_sampled top-100 gene-set,0.2634736526347365,S8,gene-level (competitive),0.4486495794864957,1.0,0.4088384265021773
+gene-property regression,peakOcc model A parametric,0.26884,S2,gene-level (competitive),0.4486495794864957,1.0,0.4495504495504495
+conditioning on other bands,peakOcc gene-property parametric,0.27402,S4,gene-level (competitive),0.4486495794864957,1.0,0.37598764871492146
+gene-property regression,alphaCz model B parametric,0.27409,S2,gene-level (competitive),0.4486495794864957,1.0,0.4495504495504495
+"hemisphere, sampling, donors",donor 9861 alone top-100 spin,0.2746725327467253,S8,spatial null on a score map,0.4486495794864957,1.0,0.4098944944215256
+gene-property regression,alphaCz model B spin,0.2747252747252747,S2,gene-level (competitive),0.4486495794864957,1.0,0.4495504495504495
+conditioning on other bands,peakOcc gene-property spin,0.2757242757242757,S4,gene-level (competitive),0.4486495794864957,1.0,0.37598764871492146
+gene-set nulls,betaCz matched spin-standardised,0.2757724227577242,S5,gene-level (competitive),0.4486495794864957,1.0,0.6763723627637235
+lobe-stratified,thetaCz gene-property spin,0.27672327672327673,S7,gene-level (competitive),0.4486495794864957,1.0,0.40416250000000004
+"gene-level null, continuous score",alphaOcc circular shift,0.27677232276772323,S6,gene-level (competitive),0.4486495794864957,1.0,0.27677232276772323
+gene-set nulls,betaCz random raw,0.2784721527847215,S5,gene-level (competitive),0.4486495794864957,1.0,0.6763723627637235
+gene-property regression,betaCz model B spin,0.2817182817182817,S2,gene-level (competitive),0.4487003354459075,1.0,0.4495504495504495
+"hemisphere, sampling, donors",lodo_14380 top-100 gene-set,0.2823717628237176,S8,gene-level (competitive),0.4487003354459075,1.0,0.4098944944215256
+gene-set nulls,peakOcc matched_coexpr spin-standardised,0.2934706529347065,S5,gene-level (competitive),0.46034855973862066,1.0,0.6763723627637235
+"hemisphere, sampling, donors",donor 9861 alone continuous spin,0.2936706329367063,S8,spatial null on a score map,0.46034855973862066,1.0,0.4129743275672432
+gene-property regression,peakOcc model B parametric,0.2964,S2,gene-level (competitive),0.4615087248322147,1.0,0.4495504495504495
+lobe-stratified,betaCz gene-property spin,0.2987012987012987,S7,gene-level (competitive),0.46199134199134195,1.0,0.40416250000000004
+gene-property regression,peakOcc model A spin,0.3026973026973027,S2,gene-level (competitive),0.46507135248857107,1.0,0.4495504495504495
+lobe-stratified,thetaCz gene-property parametric,0.30546,S7,gene-level (competitive),0.4662284210526316,1.0,0.40416250000000004
+lobe-stratified,betaCz gene-property parametric,0.3129,S7,gene-level (competitive),0.47446274509803926,1.0,0.40416250000000004
+alpha-control contrasts,alphaCz - thetaCz model A,0.3156843156843157,S3,gene-level (competitive),0.4755763716802678,1.0,0.8691308691308691
+gene-set nulls,alphaCz random raw,0.326967303269673,S5,gene-level (competitive),0.4884735517646909,1.0,0.6763723627637235
+gene-set nulls,betaCz matched_coexpr raw,0.3300669933006699,S5,gene-level (competitive),0.4884735517646909,1.0,0.6763723627637235
+alpha-control contrasts,peakOcc - betaCz model A,0.3316683316683316,S3,gene-level (competitive),0.4884735517646909,1.0,0.8691308691308691
+alpha-control contrasts,alphaOcc - betaCz model A,0.3326673326673326,S3,gene-level (competitive),0.4884735517646909,1.0,0.8691308691308691
+conditioning on other bands,alphaOcc gene-property spin,0.3426573426573426,S4,gene-level (competitive),0.49815361321010754,1.0,0.40436538461538457
+gene-set nulls,alphaCz random spin-standardised,0.3484651534846515,S5,gene-level (competitive),0.49815361321010754,1.0,0.6763723627637235
+conditioning on other bands,alphaOcc gene-property parametric,0.35045,S4,gene-level (competitive),0.49815361321010754,1.0,0.40436538461538457
+gene-property regression,thetaCz model A spin,0.3516483516483517,S2,gene-level (competitive),0.49815361321010754,1.0,0.4495504495504495
+gene-set nulls,peakOcc matched spin-standardised,0.3518648135186481,S5,gene-level (competitive),0.49815361321010754,1.0,0.6763723627637235
+"hemisphere, sampling, donors",lodo_15697 top-100 gene-set,0.3557644235576442,S8,gene-level (competitive),0.49815361321010754,1.0,0.4750239261788106
+lobe-stratified,alphaOcc continuous spin,0.3565643435656434,S7,spatial null on a score map,0.49815361321010754,1.0,0.4149156512920137
+lobe-stratified,deltaCz top-100 gene-set,0.35736426357364265,S7,gene-level (competitive),0.49815361321010754,1.0,0.4149156512920137
+"hemisphere, sampling, donors",lodo_12876 top-100 gene-set,0.3605639436056394,S8,gene-level (competitive),0.49815361321010754,1.0,0.4750239261788106
+gene-set nulls,peakOcc random spin-standardised,0.3621637836216378,S5,gene-level (competitive),0.49815361321010754,1.0,0.6763723627637235
+lobe-stratified,alphaCz top-100 gene-set,0.36346365363463656,S7,gene-level (competitive),0.49815361321010754,1.0,0.4149156512920137
+gene-property regression,alphaOcc model A parametric,0.36754,S2,gene-level (competitive),0.49815361321010754,1.0,0.4495504495504495
+"hemisphere, sampling, donors",donor 9861 left hemisphere baseline spin,0.3694630536946305,S12,location baseline (all genes),0.49815361321010754,1.0,0.4750239261788106
+gene-property regression,thetaCz model A parametric,0.37416,S2,gene-level (competitive),0.49815361321010754,1.0,0.4495504495504495
+gene-property regression,alphaOcc model A spin,0.3746253746253746,S2,gene-level (competitive),0.49815361321010754,1.0,0.4495504495504495
+lobe-stratified,betaCz top-100 gene-set,0.37476252374762525,S7,gene-level (competitive),0.49815361321010754,1.0,0.4149156512920137
+gene-set nulls,deltaCz random raw,0.3757624237576242,S5,gene-level (competitive),0.49815361321010754,1.0,0.6763723627637235
+"hemisphere, sampling, donors",lodo_9861 top-100 gene-set,0.3925607439256074,S8,gene-level (competitive),0.5145193345833955,1.0,0.4801141507470874
+alpha-control contrasts,peakOcc - thetaCz model A,0.3926073926073926,S3,gene-level (competitive),0.5145193345833955,1.0,0.8691308691308691
+"hemisphere, sampling, donors",lodo_10021 top-100 gene-set,0.3947605239476052,S8,gene-level (competitive),0.5145193345833955,1.0,0.4801141507470874
+"hemisphere, sampling, donors",lodo_10021 top-100 spin,0.40995900409959,S8,spatial null on a score map,0.5313435136933233,1.0,0.4854777680126724
+gene-set nulls,thetaCz random raw,0.4194580541945805,S5,gene-level (competitive),0.5406348254063482,1.0,0.6770453389443665
+gene-set nulls,deltaCz random spin-standardised,0.4242575742425757,S5,gene-level (competitive),0.5437997636700418,1.0,0.6770453389443665
+gene-set nulls,betaCz matched raw,0.4325567443255674,S5,gene-level (competitive),0.5513910147446793,1.0,0.6770453389443665
+"hemisphere, sampling, donors",donor 10021 alone top-100 gene-set,0.4491550844915508,S8,gene-level (competitive),0.5694206535630589,1.0,0.5182558667210201
+"spin test, Glasser (published grid)",thetaCz top100 hub,0.4533546645335466,"Table 1, S1",spatial null on a score map,0.57002457002457,1.0,0.6400301146355952
+alpha-control contrasts,alphaOcc - thetaCz model A,0.4545454545454545,S3,gene-level (competitive),0.57002457002457,1.0,0.8691308691308691
+lobe-stratified,thetaCz top-100 gene-set,0.5045495450454954,S7,gene-level (competitive),0.6293306153255642,1.0,0.5234765234765235
+alpha-control contrasts,alphaCz - betaCz model B,0.5104895104895105,S3,gene-level (competitive),0.633334579858644,1.0,0.8691308691308691
+conditioning on other bands,alphaCz residualised top-100 gene-set,0.513948605139486,S4,gene-level (competitive),0.634234448895536,1.0,0.5506592197923065
+lobe-stratified,alphaOcc gene-property parametric,0.52289,S7,gene-level (competitive),0.6391923865608077,1.0,0.5234765234765235
+lobe-stratified,alphaOcc gene-property spin,0.5234765234765235,S7,gene-level (competitive),0.6391923865608077,1.0,0.5234765234765235
+"hemisphere, sampling, donors",donor 15697 alone top-100 gene-set,0.5285471452854714,S8,gene-level (competitive),0.6420049094566983,1.0,0.5946155384461553
+gene-set nulls,alphaCz matched spin-standardised,0.5411458854114588,S5,gene-level (competitive),0.653884611538846,1.0,0.7244275572442757
+alpha-control contrasts,peakOcc - betaCz model B,0.5554445554445554,S3,gene-level (competitive),0.665797337791994,1.0,0.8691308691308691
+gene-set nulls,thetaCz random spin-standardised,0.5567443255674432,S5,gene-level (competitive),0.665797337791994,1.0,0.7244275572442757
+gene-set nulls,deltaCz matched raw,0.5675432456754325,S5,gene-level (competitive),0.675230938444617,1.0,0.7244275572442757
+gene-property regression,alphaOcc model B spin,0.5734265734265734,S2,gene-level (competitive),0.6775606703289061,1.0,0.6241
+gene-set nulls,alphaCz matched_coexpr raw,0.5753424657534246,S5,gene-level (competitive),0.6775606703289061,1.0,0.7244275572442757
+gene-set nulls,alphaCz matched_coexpr spin-standardised,0.5841415858414158,S5,gene-level (competitive),0.6844487268444872,1.0,0.7244275572442757
+gene-property regression,betaCz model A parametric,0.59738,S2,gene-level (competitive),0.696443015075377,1.0,0.6241
+gene-property regression,betaCz model A spin,0.6003996003996004,S2,gene-level (competitive),0.6964635364635365,1.0,0.6241
+gene-set nulls,deltaCz matched_coexpr raw,0.6034396560343965,S5,gene-level (competitive),0.6965074636814925,1.0,0.7244275572442757
+gene-set nulls,alphaCz matched raw,0.6079392060793921,S5,gene-level (competitive),0.6982272069822721,1.0,0.7244275572442757
+gene-property regression,alphaOcc model B parametric,0.6241,S2,gene-level (competitive),0.7132571428571428,1.0,0.6241
+gene-set nulls,deltaCz matched spin-standardised,0.6346365363463654,S5,gene-level (competitive),0.7217435119233175,1.0,0.7244275572442757
+"spin test, Glasser (published grid)",deltaCz top100 hub,0.6379362063793621,"Table 1, S1",spatial null on a score map,0.7219570725854244,1.0,0.8339737454825945
+gene-set nulls,deltaCz matched_coexpr spin-standardised,0.6439356064393561,S5,gene-level (competitive),0.7252090324948087,1.0,0.7244275572442757
+"hemisphere, sampling, donors",lodo_10021 baseline spin,0.6604339566043396,S8,location baseline (all genes),0.7399836939382985,1.0,0.7108217749653607
+"hemisphere, sampling, donors",left hemisphere top-100 gene-set,0.6634336566343366,S8,gene-level (competitive),0.7399836939382985,1.0,0.7108217749653607
+"spin test, Glasser (published grid)",thetaCz continuous hub,0.6855314468553144,"Table 1, S1",spatial null on a score map,0.7582327481537561,1.0,0.8339737454825945
+"hemisphere, sampling, donors",donor 12876 left hemisphere baseline spin,0.6863313668633136,S12,location baseline (all genes),0.7582327481537561,1.0,0.7127696321276963
+"spin test, Glasser (published grid)",deltaCz continuous hub,0.6952304769523048,"Table 1, S1",spatial null on a score map,0.7626784491362184,1.0,0.8339737454825945
+"hemisphere, sampling, donors",donor 9861 alone baseline spin,0.696930306969303,S8,location baseline (all genes),0.7626784491362184,1.0,0.7127696321276963
+alpha-control contrasts,alphaCz - thetaCz model B,0.7002997002997003,S3,gene-level (competitive),0.7627677486832417,1.0,0.8691308691308691
+gene-set nulls,thetaCz matched raw,0.7088291170882912,S5,gene-level (competitive),0.7684502577779606,1.0,0.7732681277326814
+alpha-control contrasts,alphaCz - deltaCz model A,0.7172827172827173,S3,gene-level (competitive),0.7739980949283275,1.0,0.8691308691308691
+alpha-control contrasts,alphaCz - deltaCz model B,0.7232767232767233,S3,gene-level (competitive),0.7768527768527769,1.0,0.8691308691308691
+"spin test, Glasser (published grid)",alphaCz top100 hub,0.7297270272972702,"Table 1, S1",spatial null on a score map,0.780168987709524,1.0,0.8339737454825945
+gene-set nulls,thetaCz matched_coexpr raw,0.7529247075292471,S5,gene-level (competitive),0.7968403159684032,1.0,0.7972143962074382
+alpha-control contrasts,peakOcc - deltaCz model A,0.7542457542457542,S3,gene-level (competitive),0.7968403159684032,1.0,0.8691308691308691
+conditioning on other bands,alphaOcc residualised top-100 gene-set,0.7556244375562444,S4,gene-level (competitive),0.7968403159684032,1.0,0.7556244375562444
+gene-set nulls,thetaCz matched_coexpr spin-standardised,0.7927207279272073,S5,gene-level (competitive),0.8291603272105222,1.0,0.8043195680431957
+"spin test, Glasser (published grid)",peakOcc top100 hub,0.7934206579342066,"Table 1, S1",spatial null on a score map,0.8291603272105222,1.0,0.8655498086554981
+gene-set nulls,thetaCz matched spin-standardised,0.8043195680431957,S5,gene-level (competitive),0.8349864421292993,1.0,0.8043195680431957
+alpha-control contrasts,peakOcc - thetaCz model B,0.8061938061938062,S3,gene-level (competitive),0.8349864421292993,1.0,0.8691308691308691
+alpha-control contrasts,alphaOcc - deltaCz model A,0.8181818181818182,S3,gene-level (competitive),0.8436363636363636,1.0,0.8691308691308691
+"hemisphere, sampling, donors",donor 14380 left hemisphere baseline spin,0.8369163083691631,S12,location baseline (all genes),0.855261842236829,1.0,0.8369163083691631
+alpha-control contrasts,alphaOcc - betaCz model B,0.8381618381618382,S3,gene-level (competitive),0.855261842236829,1.0,0.8691308691308691
+"spin test, Glasser (published grid)",betaCz top100 hub,0.8405159484051595,"Table 1, S1",spatial null on a score map,0.855261842236829,1.0,0.877060120074949
+alpha-control contrasts,peakOcc - deltaCz model B,0.8631368631368631,S3,gene-level (competitive),0.8716500890413934,1.0,0.8691308691308691
+alpha-control contrasts,alphaOcc - deltaCz model B,0.8641358641358642,S3,gene-level (competitive),0.8716500890413934,1.0,0.8691308691308691
+alpha-control contrasts,alphaOcc - thetaCz model B,0.8691308691308691,S3,gene-level (competitive),0.8728933404258079,1.0,0.8691308691308691
+"spin test, Glasser (published grid)",alphaOcc top100 hub,0.8865113488651135,"Table 1, S1",spatial null on a score map,0.8865113488651135,1.0,0.8865113488651135

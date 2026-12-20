@@ -113,8 +113,8 @@
 \begin{document}
 
 \section{A spin-test enrichment that gene-level nulls reverse: no
-regional transcriptomic signature for EEG alpha-power
-genetics}\label{a-spin-test-enrichment-that-gene-level-nulls-reverse-no-regional-transcriptomic-signature-for-eeg-alpha-power-genetics}
+evidence for a regional transcriptomic signature of EEG alpha-power
+genetics}\label{a-spin-test-enrichment-that-gene-level-nulls-reverse-no-evidence-for-a-regional-transcriptomic-signature-of-eeg-alpha-power-genetics}
 
 \textbf{Jacopo Schenetti}
 
@@ -173,18 +173,22 @@ against sets matched for gene length, SNP density and mean expression
 = 0.58). In the gene-property regression the association was null
 (\emph{p}\_spin = 0.21), and alpha did not exceed the control bands in
 direct contrasts (all \emph{p} ≥ 0.24). The spin result reflected a
-small elevation of expression in the target territory that most genes
-share (mean target-minus-rest difference 0.043 across all genes), tied
-to the main expression gradients and dependent on a single AHBA donor.
-In simulations, the spin test rejected for 30\% of random gene sets in
-this territory. The study had 80\% power for gene-level associations of
-ρ ≈ 0.03, so a weaker association cannot be excluded.
+small elevation of expression in the target regions that most genes
+share (mean target-minus-rest difference 0.043 across all genes). This
+offset was not carried by the main expression gradients and varied in
+sign across AHBA donors, so its origin is uncertain and possibly
+donor-specific. In simulations, the spin test rejected for 30\% of
+random gene sets in this territory. Of 232 tests reported, none survived
+false-discovery-rate correction across the full set (minimum \emph{q} =
+0.26), and nominal results among the gene-level tests were at the rate
+expected by chance. The study had 80\% power for gene-level associations
+of ρ ≈ 0.03, so a weaker association cannot be excluded.
 
-\textbf{Conclusion.} EEG alpha-power genetics shows no regionally
-specific transcriptomic signature in the generators of the rhythm. A
-spin test cannot separate a phenotype-specific signal from a generic
-property of the target location; enrichment claims in imaging
-transcriptomics need a competitive gene-level test as well.
+\textbf{Conclusion.} We found no evidence for a regionally specific
+transcriptomic signature of EEG alpha-power genetics in the generators
+of the rhythm. A spin test cannot separate a phenotype-specific signal
+from a generic property of the target location; enrichment claims in
+imaging transcriptomics need a competitive gene-level test as well.
 
 \textbf{Keywords:} imaging transcriptomics; spatial null models;
 gene-set enrichment; gene-property analysis; EEG; alpha rhythm; GWAS;
@@ -416,7 +420,10 @@ arbitrary gene set, which we call the location baseline. We examined the
 distribution of Δg and where the alpha genes fall in it; projected the
 target and non-target regions on the first three principal components
 (PC1--3) of the expression matrix (two-sided spin test); and regressed
-Δg on the PC1--3 gene loadings.
+Δg on the PC1--3 gene loadings. To ask whether the offset itself, rather
+than the gene-to-gene variation in Δg, comes from the gradients, we
+reconstructed the expression matrix from its first \emph{k} components
+and recomputed the mean Δg of the reconstruction.
 
 \textbf{Gene-property regression with a spatial null.} Following the
 gene-property framework of MAGMA (de Leeuw et al., 2015; Watanabe et
@@ -466,11 +473,20 @@ map was rotated with targets and lobes fixed.
 the left hemisphere only (180 parcels, 41 targets, expression
 re-standardised within hemisphere, left-hemisphere rotations); (ii) on
 parcels containing at least one AHBA sample; (iii) leaving out each
-donor in turn; and (iv) for each donor alone. Per-donor matrices were
-obtained by re-running \emph{abagen} with the same parameters and
-averaging donors with missing values ignored, which reproduces the
-published matrix (maximum absolute difference 1.3 ×
+donor in turn; (iv) for each donor alone; and (v) for each donor in the
+left hemisphere, the only hemisphere sampled in all five donors.
+Per-donor matrices were obtained by re-running \emph{abagen} with the
+same parameters and averaging donors with missing values ignored, which
+reproduces the published matrix (maximum absolute difference 1.3 ×
 10\textsuperscript{-7}).
+
+\textbf{Multiple testing across all analyses.} Every \emph{p}-value
+computed on the data and reported in the article or the supplementary
+tables was collected, and Benjamini--Hochberg FDR was applied across the
+full set and within families of related tests; the Benjamini--Yekutieli
+procedure, valid under any dependence, is also reported. Power
+simulations and the PC1 implementation check were excluded, since they
+test the method rather than the data.
 
 \textbf{Power simulations.} For the gene-set analysis, we planted sets
 of 84 genes (the alpha top-100 genes present in the expression matrix)
@@ -508,7 +524,8 @@ the brainsmash comparison were first run on 22 July (00:17 UTC), after
 the spin results were known. Which score would be primary was not
 recorded before the gene-based results were seen, so we treat the two
 scores on an equal footing. All analyses in Section 2.7 were added
-during peer review (November 2026), most at the reviewers' request.
+during peer review (November--December 2026), most at the reviewers'
+request.
 
 \subsection{3. Results}\label{results}
 
@@ -693,8 +710,13 @@ percentile 52.8, IQR 24.6--77.3). The PC1--3 gene loadings explained
 78\% of the variance of Δg; no single gradient separated targets from
 rest (targets vs rest on PC1, PC2 and PC3: \emph{z} = −1.66, −1.80 and
 +1.54; two-sided \emph{p} = 0.098, 0.066 and 0.131), but together the
-gradients account for most of each gene's target-minus-rest contrast
-(Supplementary Table S9).
+gradients account for most of how Δg varies across genes (Supplementary
+Table S9). They do not account for its mean. Reconstructed from PC1--3,
+the expression matrix gives a mean Δg of 0.0014, 3\% of the observed
+0.0435, because the contributions of PC1 (−0.023) and PC2 (+0.026)
+cancel; equivalently, regressing Δg on the PC1--3 loadings leaves an
+intercept of 0.044. The offset is recovered only with 10 or more
+components (Supplementary Table S11).
 
 The gene-property regression asks the question the spin test cannot:
 whether genes with stronger alpha association are more target-elevated
@@ -764,8 +786,8 @@ Lobe-stratified random-gene-set null (\emph{p}) & 0.36 & 0.09 & 0.11 \\
 }
 
 \subsubsection{3.7 The location baseline depends on the target lobes and
-on one
-donor}\label{the-location-baseline-depends-on-the-target-lobes-and-on-one-donor}
+on the
+donors}\label{the-location-baseline-depends-on-the-target-lobes-and-on-the-donors}
 
 Comparing targets only with non-targets in the same lobe (frontal 44
 targets / 83 non-targets, parietal 21/67, occipital 17/14) reduced the
@@ -775,10 +797,11 @@ spin-significant (\emph{p}\_spin = 0.10), the continuous score was
 borderline (\emph{p}\_spin = 0.048), and the gene-level tests were null
 (Table 3; Supplementary Table S7). In the stratified gene-property
 regression, the delta control band reached \emph{p}\_spin = 0.003, which
-survives Bonferroni correction over six phenotypes (0.018). We did not
-predict this result, it concerns a control band, and it appears in one
-of several adjusted models, so we report it as exploratory and do not
-interpret it.
+survives Bonferroni correction over six phenotypes (0.018) but not
+correction across all the tests reported (\emph{q} = 0.26; Section
+3.10). We did not predict this result, it concerns a control band, and
+it appears in one of several adjusted models, so we report it as
+exploratory and do not interpret it.
 
 The baseline was not an interpolation artefact: it persisted in the left
 hemisphere alone (0.051; \emph{p}\_spin = 0.061) and in the 301 parcels
@@ -792,8 +815,14 @@ baseline (Δg −0.007; \emph{p}\_spin = 0.66) and both nominal spin
 results (top-100 \emph{p}\_spin = 0.41; continuous 0.22). Analysed
 alone, the two bilateral donors disagreed: the baseline was present in
 donor 10021 (0.063; \emph{p}\_spin = 0.044) and absent in donor 9861
-(−0.013; \emph{p}\_spin = 0.70). The random-gene-set result was stable
-in every variant (\emph{p}\_geneset 0.26--0.40).
+(−0.013; \emph{p}\_spin = 0.70). In the left hemisphere, where all five
+donors have samples, the donors disagreed in sign: the baseline was
+0.008, 0.039, −0.028, −0.025 and 0.128 for donors 9861, 10021, 12876,
+14380 and 15697, and only the last was nominally significant
+(\emph{p}\_spin = 0.031; Supplementary Table S11). The offset is
+therefore of uncertain, possibly donor-specific origin; the data do not
+establish it as a property of the target regions. The random-gene-set
+result was stable in every variant (\emph{p}\_geneset 0.26--0.40).
 
 \subsubsection{3.8 Sensitivity: what effects the study could
 detect}\label{sensitivity-what-effects-the-study-could-detect}
@@ -877,16 +906,38 @@ Yan-600 & 600 & 180 & Top-100 & 0.94 & 0.200 \\
 \end{longtable}
 }
 
+\subsubsection{3.10 Multiple testing across all
+analyses}\label{multiple-testing-across-all-analyses}
+
+Counting every \emph{p}-value computed on the data and reported here or
+in the supplementary tables gives 232 tests, of which 41 have \emph{p}
+\textless{} 0.05 (11.6 expected if all null hypotheses were true). None
+survives Benjamini--Hochberg correction across the full set (minimum
+\emph{q} = 0.26; Benjamini--Yekutieli: all \emph{q} = 1), and within
+families of related tests the smallest \emph{q} is 0.09 (Supplementary
+Table S12). The nominal results are not spread evenly. Among the 127
+gene-level tests, which compare the alpha genes with other genes, 8 are
+nominal against 6.4 expected by chance: six are variants of the delta
+gene-property regression and two are the gene-level nulls (circular
+shift and label permutation) for the central-alpha continuous score
+(Section 3.5). Among the 67 tests of a spatial null on a score map, 22
+are nominal against 3.4 expected, 6 of the 20 tests on the all-gene
+baseline map, and 5 of the 18 variants in the decomposition of the
+continuous-score test (Section 3.5). The excess of nominal results is in
+the tests that pick up the location offset, as the simulations predict
+(Section 3.8).
+
 \subsection{4. Discussion}\label{discussion}
 
 We asked whether genes associated with EEG alpha power are more highly
 expressed in the cortical generators of the alpha rhythm than elsewhere,
-and more so than genes for other bands. They are not. A spin test
-supports enrichment for one alpha phenotype in one parcellation, but the
-alpha genes are no different from random or matched genes in the same
-territory, show no association in a gene-property regression with a
-spatial null, do not exceed the control bands in direct contrasts, and
-do not survive correction for multiple tests.
+and more so than genes for other bands. We found no evidence that they
+are. A spin test supports enrichment for one alpha phenotype in one
+parcellation, but the alpha genes are no different from random or
+matched genes in the same territory, show no association in a
+gene-property regression with a spatial null, do not exceed the control
+bands in direct contrasts, and do not survive correction for multiple
+tests.
 
 \subsubsection{4.1 What the spin test does and does not
 show}\label{what-the-spin-test-does-and-does-not-show}
@@ -895,12 +946,12 @@ A spin test asks whether a brain map overlaps the target regions more
 than its spatial smoothness allows. Here the answer was yes, and a
 second spatial null agreed. But the gene-level analyses show what the
 overlap consists of: most genes are slightly more expressed in the
-target territory than in the rest of cortex, mainly because of where the
-targets lie on the large-scale expression gradients, and this baseline
-was carried mostly by one of the two donors with right-hemisphere
-samples. Any gene set inherits it. In this territory the spin test
-rejected for 30\% of random gene sets, so a spin-significant result here
-says little about the genes.
+target regions than in the rest of cortex. The main expression gradients
+do not explain this offset, and it varies in sign across AHBA donors, so
+it may be a property of particular donors rather than of the target
+regions. Whatever its origin, any gene set inherits it. In this
+territory the spin test rejected for 30\% of random gene sets, so a
+spin-significant result here says little about the genes.
 
 Co-expression does not account for it. Co-expression within a gene set
 inflates nulls that permute genes (Fulcher et al., 2021); a spin test
@@ -934,8 +985,9 @@ genetically correlated (Smit et al., 2018), and here the gene statistics
 of central alpha correlate 0.11--0.37 with those of the control bands.
 Conditioning on the control bands did not reveal an alpha-specific
 signal. To the extent that any EEG-power genetics is over-represented in
-this territory, it is not specific to alpha; the one result surviving
-correction in an adjusted model concerned delta and was not predicted.
+this territory, it is not specific to alpha. The strongest single
+result, in an adjusted model, concerned delta; it was not predicted and
+does not survive correction across all tests.
 
 \textbf{Spatial resolution of the target.} The alpha sources were
 localised with MEG minimum-norm estimation, whose point-spread is on the
@@ -970,28 +1022,30 @@ regional expression of alpha-associated genes.
 \subsection{5. Limitations}\label{limitations}
 
 Beyond the bounds above: (i) The AHBA comprises six donors, of which we
-used five; only two have right-hemisphere samples, and the spin-level
-result depended on one of them, so regional estimates carry substantial
-uncertainty. (ii) The genetic phenotypes are scalp EEG band power, while
-the generators were localised with MEG, which is relatively insensitive
-to radial sources; the MEG generators are an imperfect proxy for the
-sources of the genotyped EEG signal. (iii) The 41 alpha sources are a
-curated selection designed for broad coverage, not an exhaustive
-generator map, and their large frontal contingent may partly reflect
-connectivity hubs. (iv) The target regions sit at a particular position
-on the cortical expression gradients, which produces the location
-baseline; the lobe-stratified and gene-property analyses address it but
-do not remove every possible location confound. (v) The matched nulls
-match on gene length, SNP density and mean expression; other gene
-properties could matter. (vi) The power simulations assume a linear
-relation between gene association and Δg, and a planted signal drawn
-from the most target-enriched genes; other forms of signal could be
-detected with different power. (vii) The study was not pre-registered;
-the gene-level nulls were first run after the spin results were known,
-and most analyses were added during review (Section 2.9). (viii)
-Regional expression is correlated with function but does not license
-mechanistic claims, and the analysis is restricted to cortex and to
-common variants tagged by the reference panel.
+used five; only two have right-hemisphere samples, the spin-level result
+depended on one of them, and the location offset differed in sign across
+donors, so regional estimates carry substantial uncertainty. (ii) The
+genetic phenotypes are scalp EEG band power, while the generators were
+localised with MEG, which is relatively insensitive to radial sources;
+the MEG generators are an imperfect proxy for the sources of the
+genotyped EEG signal. (iii) The 41 alpha sources are a curated selection
+designed for broad coverage, not an exhaustive generator map, and their
+large frontal contingent may partly reflect connectivity hubs. (iv) The
+origin of the location baseline is uncertain: it is not carried by the
+main expression gradients and may be donor-specific. The lobe-stratified
+and gene-property analyses address it but do not remove every possible
+location confound. (v) The matched nulls match on gene length, SNP
+density and mean expression; other gene properties could matter. (vi)
+The power simulations assume a linear relation between gene association
+and Δg, and a planted signal drawn from the most target-enriched genes;
+other forms of signal could be detected with different power. (vii) The
+study was not pre-registered; the gene-level nulls were first run after
+the spin results were known, and most analyses were added during review
+(Section 2.9). With 232 tests reported, nominal results are expected by
+chance; none survives correction across the full set (Section 3.10).
+(viii) Regional expression is correlated with function but does not
+license mechanistic claims, and the analysis is restricted to cortex and
+to common variants tagged by the reference panel.
 
 \subsection{6. Future directions: an aperiodic-component
 GWAS}\label{future-directions-an-aperiodic-component-gwas}
@@ -1022,14 +1076,14 @@ the spatial null from the start.
 
 \subsection{7. Conclusion}\label{conclusion}
 
-Genes associated with EEG alpha power show no regionally specific
-transcriptomic concentration in the cortical generators of the alpha
-rhythm. A spin test suggested enrichment, but the alpha genes did not
-differ from random or matched genes in the same territory, showed no
-association in a gene-property regression with a spatial null, and did
-not exceed the control bands. The spin-significant result came from a
-small elevation of expression in the target territory that most genes
-share, tied to the cortical expression gradients and to one AHBA donor.
+We found no evidence that genes associated with EEG alpha power are
+regionally concentrated, in transcriptomic terms, in the cortical
+generators of the alpha rhythm. A spin test suggested enrichment, but
+the alpha genes did not differ from random or matched genes in the same
+territory, showed no association in a gene-property regression with a
+spatial null, and did not exceed the control bands. The spin-significant
+result came from a small elevation of expression in the target regions
+that most genes share, of uncertain and possibly donor-specific origin.
 Detecting a weak true signal, if one exists, would need a larger EEG
 GWAS, generator maps at a resolution closer to that of transcriptomic
 parcellations, and phenotypes that separate periodic from aperiodic
@@ -1079,14 +1133,15 @@ reported value can be regenerated from the archived code.
 
 \subsection{Supplementary information}\label{supplementary-information}
 
-Supplementary Tables S1--S10 (prefrontal-hub subset; gene-property
+Supplementary Tables S1--S12 (prefrontal-hub subset; gene-property
 regression; alpha--control contrasts; conditioning on the other bands;
 random, matched and co-expression-preserving gene-set nulls; gene-level
 null for the continuous score and its decomposition; lobe-stratified
 contrast; hemisphere, sampling and donor robustness; location baseline
-and gradients; power simulations) are available in the Zenodo archive
-(Schenetti, 2026), file \texttt{revision/supplementary.md}, with the
-underlying result files in machine-readable form (CSV, JSON).
+and gradients; power simulations; origin of the location baseline; all
+tests with FDR) are available in the Zenodo archive (Schenetti, 2026),
+file \texttt{revision/supplementary.md}, with the underlying result
+files in machine-readable form (CSV, JSON).
 
 \subsection{Author contributions}\label{author-contributions}
 
@@ -1215,7 +1270,7 @@ content of this article.
 \item
   Schenetti, J. (2026). \emph{Neurogenetics: imaging transcriptomics of
   EEG alpha-power genetics, code, derived data and revision analyses}
-  (Version 1.1.0) {[}Software and data{]}. Zenodo.
+  (Version 1.2.0) {[}Software and data{]}. Zenodo.
   https://doi.org/10.5281/zenodo.21514560
 \item
   Smit, D. J. A., Posthuma, D., Boomsma, D. I., \& de Geus, E. J. C.

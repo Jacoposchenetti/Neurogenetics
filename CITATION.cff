@@ -8,12 +8,12 @@ abstract: >-
   alpha rhythm, and evaluating that inference against spatial and gene-level null
   models (spin test; random, matched and co-expression-preserving gene-set nulls;
   MAGMA gene-property regression with a spatial null). Includes the analyses added
-  in peer review (PCI Neuroscience, round 1). Covers
+  in peer review (PCI Neuroscience, rounds 1 and 2). Covers
   MAGMA gene-based association from ENIGMA-EEG summary statistics, Allen Human Brain
   Atlas regional expression via abagen, and spatial enrichment testing across six
   EEG phenotypes and three cortical parcellations.
-version: 1.1.0
-date-released: "2026-12-01"
+version: 1.2.0
+date-released: "2026-12-20"
 license: MIT
 repository-code: "https://github.com/Jacoposchenetti/Neurogenetics"
 doi: 10.5281/zenodo.21514560

@@ -1,0 +1,5 @@
+kind,n_tests,n_p_below_05,min_p,expected_below_05_if_all_null
+decomposition of one test,18,5,0.0315968403159684,0.9
+gene-level (competitive),127,8,0.002997002997002997,6.3500000000000005
+location baseline (all genes),20,6,0.0106989301069893,1.0
+spatial null on a score map,67,22,0.0044995500449955,3.35

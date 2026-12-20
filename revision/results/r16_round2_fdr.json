@@ -1,0 +1,8 @@
+{
+  "n_tests": 232,
+  "n_p_below_05": 41,
+  "expected_below_05_if_all_null": 11.600000000000001,
+  "min_q_bh_all": 0.262117387755102,
+  "n_q_bh_all_below_05": 0,
+  "min_q_by_all": 1.0
+}

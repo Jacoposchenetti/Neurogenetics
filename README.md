@@ -5,12 +5,12 @@
 
 Code and derived results for the study:
 
-> **A spin-test enrichment that gene-level nulls reverse: no regional transcriptomic
-> signature for EEG alpha-power genetics**
+> **A spin-test enrichment that gene-level nulls reverse: no evidence for a regional
+> transcriptomic signature of EEG alpha-power genetics**
 
 The manuscript is in [`paper/manuscript.pdf`](paper/manuscript.pdf) (source:
 `paper/manuscript.md`, `paper/manuscript.tex`). This is the version revised after the
-first round of review at PCI Neuroscience (December 2026); the analyses added in
+second round of review at PCI Neuroscience (December 2026); the analyses added in
 revision are in [`revision/`](revision/README.md). The first preprint version
 (v1.0.0, July 2026) had the title *A significant enrichment that is not: spatial
 nulls, co-expression, and the imaging transcriptomics of EEG alpha-power genetics*.
@@ -38,8 +38,9 @@ supports it: the alpha genes do not differ from random gene sets (*p* = 0.33), f
 sets matched for gene length, SNP density and mean expression (*p* = 0.61), or from
 co-expression-matched sets (*p* = 0.58), and the gene-property regression is null
 (*p*_spin = 0.21). The spin result comes from a small elevation of expression in the
-target territory that most genes share, tied to the cortical expression gradients and
-to one AHBA donor; in this territory the spin test rejects for 30% of random gene sets.
+target regions that most genes share, of uncertain and possibly donor-specific origin;
+in this territory the spin test rejects for 30% of random gene sets. Of 232 tests
+reported, none survives FDR correction across the full set.
 Enrichment claims should report a competitive gene-level test alongside the spatial
 null.
 
@@ -59,7 +60,7 @@ results/figures/         intermediate figures produced by the analysis scripts
 results/logs/            per-run JSON logs (parameters, seeds, package versions)
 paper/                   manuscript + publication figures
 paper/figures/           final figures and shared plotting style
-revision/                analyses added in peer review (PCI Neuro, round 1): scripts,
+revision/                analyses added in peer review (PCI Neuro, rounds 1-2): scripts,
                          results, figures, supplementary tables
 docs/methods_notes.md    methodological decisions and rationale
 ```
@@ -224,7 +225,7 @@ Further rationale is in [`docs/methods_notes.md`](docs/methods_notes.md).
 If you use this code, please cite the archived release:
 
 > Schenetti, J. (2026). *Neurogenetics: analysis code and derived results for an
-> imaging-transcriptomics test of EEG alpha-power genetics* (v1.1.0) [Software].
+> imaging-transcriptomics test of EEG alpha-power genetics* (v1.2.0) [Software].
 > Zenodo. https://doi.org/10.5281/zenodo.21514560
 
 together with the manuscript and the underlying resources:

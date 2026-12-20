@@ -1,0 +1,121 @@
+{
+  "observed_mean_dg": 0.043468366954306274,
+  "reconstruction": [
+    {
+      "components": 1,
+      "mean_dg_reconstructed": -0.022751147473895773,
+      "share_of_observed": -0.5233954958052982,
+      "variance_explained_expression": 0.1702068941585466
+    },
+    {
+      "components": 2,
+      "mean_dg_reconstructed": 0.0030249144146975264,
+      "share_of_observed": 0.0695888671842055,
+      "variance_explained_expression": 0.2750070336899988
+    },
+    {
+      "components": 3,
+      "mean_dg_reconstructed": 0.0014257457267290578,
+      "share_of_observed": 0.0327996155969649,
+      "variance_explained_expression": 0.36457035481625266
+    },
+    {
+      "components": 5,
+      "mean_dg_reconstructed": 0.007730060685393863,
+      "share_of_observed": 0.17783186319190833,
+      "variance_explained_expression": 0.4859176701559858
+    },
+    {
+      "components": 10,
+      "mean_dg_reconstructed": 0.05164021335800965,
+      "share_of_observed": 1.1879952474932767,
+      "variance_explained_expression": 0.6458055361097006
+    },
+    {
+      "components": 20,
+      "mean_dg_reconstructed": 0.04614947440197882,
+      "share_of_observed": 1.0616795070882445,
+      "variance_explained_expression": 0.7631829001977054
+    },
+    {
+      "components": 50,
+      "mean_dg_reconstructed": 0.04307331417043909,
+      "share_of_observed": 0.9909117178411035,
+      "variance_explained_expression": 0.8643281062192552
+    }
+  ],
+  "per_pc_contribution_1to5": [
+    -0.022751147473895773,
+    0.0257760618885933,
+    -0.0015991686879684686,
+    -0.0012701560956338528,
+    0.007574471054298658
+  ],
+  "check_sum_all_components": 0.04346836695430628,
+  "regression_on_loadings": {
+    "intercept": 0.043718544774169095,
+    "mean_of_fitted_without_intercept": -0.00025017781986280837
+  },
+  "left_hemisphere_per_donor": [
+    {
+      "genes_used": 15563,
+      "mean_dg": 0.007781618984604834,
+      "region_map_diff": 0.007781618984604888,
+      "p_spin": 0.36946305369463056,
+      "parcels_with_values": 180,
+      "donor": "9861",
+      "samples_left": 212,
+      "samples_left_targets": 48
+    },
+    {
+      "genes_used": 15563,
+      "mean_dg": 0.039307557173460385,
+      "region_map_diff": 0.039307557173460315,
+      "p_spin": 0.23117688231176883,
+      "parcels_with_values": 180,
+      "donor": "10021",
+      "samples_left": 173,
+      "samples_left_targets": 59
+    },
+    {
+      "genes_used": 15562,
+      "mean_dg": -0.02785565548925068,
+      "region_map_diff": -0.02785565548925082,
+      "p_spin": 0.6863313668633136,
+      "parcels_with_values": 180,
+      "donor": "12876",
+      "samples_left": 170,
+      "samples_left_targets": 43
+    },
+    {
+      "genes_used": 15562,
+      "mean_dg": -0.025210700431552498,
+      "region_map_diff": -0.02521070043155246,
+      "p_spin": 0.8369163083691631,
+      "parcels_with_values": 180,
+      "donor": "14380",
+      "samples_left": 252,
+      "samples_left_targets": 68
+    },
+    {
+      "genes_used": 15563,
+      "mean_dg": 0.12747221178898696,
+      "region_map_diff": 0.12747221178898674,
+      "p_spin": 0.030996900309969003,
+      "parcels_with_values": 180,
+      "donor": "15697",
+      "samples_left": 226,
+      "samples_left_targets": 68
+    },
+    {
+      "genes_used": 15563,
+      "mean_dg": 0.05095326541713426,
+      "region_map_diff": 0.05095326541713423,
+      "p_spin": 0.060993900609939006,
+      "parcels_with_values": 180,
+      "donor": "all five (mean)",
+      "samples_left": 1033,
+      "samples_left_targets": 286
+    }
+  ]
+}

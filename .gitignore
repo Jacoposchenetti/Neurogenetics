@@ -44,8 +44,6 @@ Thumbs.db
 .vscode/
 .idea/
 
-# tooling config
-.claude/
 
 # Revision analyses: large regenerable MAGMA covariate files (1,000 rotated columns each)
 revision/magma/covar_spin.txt

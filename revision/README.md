@@ -1,6 +1,6 @@
-# Revision analyses (PCI Neuroscience, round 1)
+# Revision analyses (PCI Neuroscience, rounds 1 and 2)
 
-Analyses added in response to the first round of review (November–December 2026).
+Analyses added in response to the first and second rounds of review (November–December 2026).
 They read the derived data of the main pipeline and never modify it. Results are
 summarised in [`RESULTS.md`](RESULTS.md); the supplementary tables of the revised
 manuscript are in [`supplementary.md`](supplementary.md), generated from the files in
@@ -9,12 +9,12 @@ manuscript are in [`supplementary.md`](supplementary.md), generated from the fil
 ## Layout
 
 ```
-scripts/     r1–r14, run in numerical order (see below)
+scripts/     r1–r16, run in numerical order except r14, which runs last (see below)
 magma/       MAGMA gene-property inputs and outputs (*.gsa.out.txt), run_geneprop.sh
 results/     CSV and JSON outputs of every script
 figures/     revision figures (also copied to paper/figures/)
-RESULTS.md   dated results notes (29 Nov and 30 Nov 2026)
-supplementary.md   Supplementary Tables S1–S10
+RESULTS.md   dated results notes (29–30 Nov and 20 Dec 2026)
+supplementary.md   Supplementary Tables S1–S12
 ```
 
 ## What each script does
@@ -34,7 +34,9 @@ supplementary.md   Supplementary Tables S1–S10
 | `r10_alpha_conditioned.py` | alpha conditioned on theta, beta and delta | `results/alpha_conditioned_*.csv` |
 | `r11_power_simulation.py` | planted gene sets and synthetic gene z; power of each test | `results/power_*.csv` |
 | `r12_power_figure.py` | power figure | `figures/rev_fig_power.png` |
-| `r14_supplementary.py` | Supplementary Tables S1–S10 from the result files | `supplementary.md` |
+| `r15_round2_location.py` | round 2: mean Δg of PC reconstructions; location baseline per donor in the left hemisphere | `results/round2_dg_reconstruction.csv`, `results/round2_left_baseline_per_donor.csv` |
+| `r16_round2_fdr.py` | round 2: every reported p-value, FDR across the full set and by family | `results/round2_all_tests_fdr.csv`, `results/round2_fdr_by_*.csv` |
+| `r14_supplementary.py` | Supplementary Tables S1–S12 from the result files (run last) | `supplementary.md` |
 
 ## Requirements
 

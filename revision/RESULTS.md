@@ -1,4 +1,4 @@
-# PCI Neuro revision, round 1: results (batch 1 29 Nov 2026, batch 2 30 Nov 2026)
+# PCI Neuro revision: results (round 1: 29–30 Nov 2026; round 2: 20 Dec 2026)
 
 Analyses answering the anonymous reviewer (comments #1, #4, #5, #7, #8; "R2" below)
 and Dr Aydin. All numbers below are copied from the output files in `results/`;
@@ -292,6 +292,67 @@ target-enriched genes would very likely have been detected.
   gene-level association (ρ < 0.02) cannot be excluded.
 - Open, exploratory: deltaCz in the lobe-stratified MAGMA model (p_spin 0.003).
 
+# Round 2 (20 Dec 2026)
+
+PCI decision of 19 Dec 2026: Dr Aydin recommends; the anonymous reviewer asks four
+more points. Scripts `r15_round2_location.py`, `r16_round2_fdr.py`.
+
+## 12. Does the offset come from the gradients? (point 1)
+
+`results/round2_dg_reconstruction.csv`. Expression reconstructed from its first k
+principal components; mean Δg of the reconstruction vs the observed 0.0435.
+
+| Components | Mean Δg reconstructed | Share of observed | Expression variance |
+|---|---|---|---|
+| 1 | −0.0228 | −52% | 17.0% |
+| 2 | 0.0030 | 7% | 27.5% |
+| 3 | 0.0014 | 3% | 36.5% |
+| 5 | 0.0077 | 18% | 48.6% |
+| 10 | 0.0516 | 119% | 64.6% |
+| 20 | 0.0461 | 106% | 76.3% |
+| 50 | 0.0431 | 99% | 86.4% |
+
+PC1 and PC2 contribute −0.023 and +0.026 and cancel. The gradients explain how Δg
+varies across genes (R² 0.78) but not its mean: regressing Δg on the PC1–3 loadings,
+the intercept is 0.0437 and the fitted part has mean −0.0003. The round-1 wording
+("tied to the main expression gradients") was wrong for the offset.
+
+## 13. Location baseline per donor, left hemisphere (point 2)
+
+`results/round2_left_baseline_per_donor.csv`. 180 left parcels, 41 targets, each
+donor z-scored within the hemisphere; genes z-scored over the parcels the donor has.
+
+| Donor | Left samples (targets) | Mean Δg | p_spin |
+|---|---|---|---|
+| 9861 | 212 (48) | 0.008 | 0.370 |
+| 10021 | 173 (59) | 0.039 | 0.231 |
+| 12876 | 170 (43) | −0.028 | 0.686 |
+| 14380 | 252 (68) | −0.025 | 0.837 |
+| 15697 | 226 (68) | 0.128 | 0.031 |
+| all five (mean) | 1033 (286) | 0.051 | 0.061 |
+
+The donors disagree in sign; only 15697 shows a clear left-hemisphere offset. With
+the bilateral result (present in 10021, absent in 9861), the offset is of uncertain,
+possibly donor-specific origin, not an established property of the target territory.
+
+## 14. All tests and FDR across the full grid (point 3)
+
+`results/round2_all_tests_fdr.csv` (every p-value computed on the data and reported;
+power simulations and the PC1 implementation check excluded). 232 tests, 41 with
+p < 0.05 (11.6 expected if all null). BH-FDR across all: minimum q = 0.26, none
+below 0.05 (BY: all q = 1). Within families the smallest q is 0.09.
+
+| Kind of test | Tests | p < 0.05 | Expected |
+|---|---|---|---|
+| gene-level (competitive) | 127 | 8 | 6.4 |
+| spatial null on a score map | 67 | 22 | 3.4 |
+| location baseline (all genes) | 20 | 6 | 1.0 |
+| decomposition of one test | 18 | 5 | 0.9 |
+
+Nominal results among gene-level tests are at chance level (8 vs 6.4: six are deltaCz
+gene-property variants, two the alphaCz continuous gene-level null of section 4); the excess is in spatial-null tests on score maps and baseline maps, as
+expected if the spin test picks up the location offset.
+
 ## Files
 
 - `scripts/r1_location_diagnostics.py` → `results/r1_location_diagnostics.json`, `results/delta_g_glasser.csv`, `magma/covar_*.txt`
@@ -305,4 +366,6 @@ target-enriched genes would very likely have been detected.
 - `scripts/r8_matched_geneset_null.py` → `results/matched_geneset_null.csv`
 - `scripts/r9_lobe_stratified.py` → `results/lobe_stratified.csv`, `magma/strat_*`
 - `scripts/r10_alpha_conditioned.py` → `results/alpha_conditioned_*.csv`, `magma/cond_*`
+- `scripts/r15_round2_location.py` → `results/round2_dg_reconstruction.csv`, `results/round2_left_baseline_per_donor.csv`
+- `scripts/r16_round2_fdr.py` → `results/round2_all_tests_fdr.csv`, `results/round2_fdr_by_*.csv`
 - `scripts/r11_power_simulation.py`, `scripts/r12_power_figure.py` → `results/power_*.csv`, `figures/rev_fig_power.png`
